@@ -1,0 +1,119 @@
+{
+  "site": {
+    "title": "오늘의 영어 아티클",
+    "tagline": "매일 아침 7시, 영어 아티클 한 편과 쉬운 영어 요약"
+  },
+  "articles": [
+    {
+      "id": "linguist-ai-language",
+      "date": "2026-12-10",
+      "title": "How to Use AI to Learn a Language, Not Replace People: A Linguist's Perspective",
+      "url": "https://x.com/WillyDevRel/status/2122288047731417356",
+      "topics": [
+        "영어 공부",
+        "AI·기술"
+      ],
+      "difficulty": "도전",
+      "easy_summary": [
+        "Can AI help you learn a language? Yes, says one linguist who speaks many languages. But AI should help you talk with real people, not take their place.",
+        "AI can talk with you, ask about your day, and fix your grammar. Still, it does not care about you the way a friend does. When you talk with a person you want to know, you care what they think of you. That feeling is missing with a machine.",
+        "People often learn a language to belong. A child in a new school wants to play with other kids. A student in another country wants to make friends. Someone with a partner from another country wants to understand them. In these cases, the language is a way to get closer to people.",
+        "Talking with AI can still help. It is good practice before a real talk. The important question is whether it helps you have the conversations you really want.",
+        "The same is true for lessons. AI can make new lessons again and again. But more lessons do not give you a reason to study. It is better to start with a real problem. Maybe you could not explain something to someone. Maybe you did not understand a book or a TV show. Then AI can help you understand that problem and practice it.",
+        "The writer takes Russian classes twice a week. Russian \"verbs of motion\" (verbs that show how someone moves or goes) are hard for them. So between classes, they ask AI: \"I could not tell my teacher where I went last weekend. Help me understand the verbs I needed, then ask me questions.\"",
+        "For this writer, good AI practice is not about talking to AI for a long time. It is about this: when you go back to your teacher, a friend, or a book, can you now do something that was hard before?"
+      ],
+      "expressions": [
+        {
+          "en": "take someone's place",
+          "ko": "~을 대신하다"
+        },
+        {
+          "en": "belong",
+          "ko": "어울리다, 소속감을 느끼다"
+        },
+        {
+          "en": "again and again",
+          "ko": "몇 번이고 반복해서"
+        }
+      ],
+      "korean_summary": "언어학자이자 여러 언어를 구사하는 저자가 쓴 글이에요. AI는 대화 연습을 도와줄 수 있지만, 실제 사람과 관계를 맺으며 나누는 대화를 대신할 수는 없다고 해요. AI가 끝없이 만들어 주는 수업보다, 실제로 막혔던 부분이나 말하고 싶었던 내용에서 출발한 연습이 더 의미 있다고 주장해요. 책이나 드라마를 보다가 이해되지 않은 부분을 AI와 함께 풀어 보는 식이에요. AI 연습이 쓸모 있는지는 AI와 얼마나 오래 이야기했는지가 아니라, 다시 선생님이나 친구, 책을 만났을 때 전에 어려웠던 것이 쉬워졌는지로 판단해야 한다고 마무리해요."
+    },
+    {
+      "id": "6-ai-prompts-learning",
+      "date": "2026-12-10",
+      "title": "6 AI Prompts That Make You Dangerously Good at Learning (Without the Brain Rot)",
+      "url": "https://x.com/ritsuwork/status/2115086859193954651",
+      "topics": [
+        "AI·기술",
+        "자기계발·동기부여"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "You study with AI for an hour. It explains the chapter, gives examples, and answers every question. You understand almost everything, and you feel very productive. Then someone asks you to explain the idea without looking. You know you have seen the answer, but you cannot build it yourself.",
+        "Why does this happen? When an explanation is clear, you think, \"Of course, that makes sense.\" But that easy feeling can trick you. You may think you understand and will remember. Recognizing (knowing something when you see it) is not the same as recall (bringing it back from memory by yourself).",
+        "In a 2006 study, some students read a text again, and other students practiced bringing it back from memory. Reading again helped on a test five minutes later. But practice from memory helped more on tests given later, even though the students who only read again felt more sure.",
+        "So, do not use AI as an answer machine. Use it like a strict tutor. It should find your blind spots (weak points you do not notice) and make you do the thinking. The article gives six prompts that you can copy into ChatGPT, Claude, or Gemini.",
+        "1. The Diagnostic Tutor asks you five questions, one at a time. After each answer, you rate how sure you are, from 1 to 5. At the end, it shows where you were sure but wrong.",
+        "2. The Socratic Professor asks one question at a time and does not give you the answer. It helps you find the reasoning yourself.",
+        "3. The Misconception Hunter looks for wrong ideas that feel true. It asks tricky questions, and it can give you a counterexample (an example that shows your idea is wrong).",
+        "4. The Examiner gives you a hard question and checks your answer with clear rules, such as accuracy, reasoning, and evidence. Then it gives you a similar question to try alone. The writer warns that AI can grade wrong, so check important results with your teacher or textbook.",
+        "5. The Real-World Test puts the idea in a new, real-life situation. It shows whether you can use what you learned outside the textbook.",
+        "6. The Memory Architect looks at the mistakes in your conversation. It makes review questions for tomorrow, three days later, and next week.",
+        "You do not need all six every time. For a 20-minute session, the writer suggests this order: find one gap, work out the reasoning, test yourself, and then plan a review.",
+        "The conclusion: the best AI tutor is not the one that always has the answer. It is the one that helps you need it less. Next time you study with AI, try one small change. Before you ask it to explain the chapter, ask it to test what you think you already know."
+      ],
+      "expressions": [
+        {
+          "en": "recognition vs. recall",
+          "ko": "보고 알아보기 vs. 스스로 떠올리기"
+        },
+        {
+          "en": "retrieval practice",
+          "ko": "기억에서 꺼내 보는 연습"
+        },
+        {
+          "en": "blind spot",
+          "ko": "스스로 모르는 약점"
+        }
+      ],
+      "korean_summary": "AI에게 설명만 들으면 내용을 알아보기만 하고, 스스로 떠올릴 수는 없는 상태가 되기 쉽다고 해요. 쉽게 이해되는 느낌을 진짜 이해로 착각하게 된다는 거예요. 그래서 AI를 답을 주는 기계가 아니라, 내가 모르는 부분을 찾아내고 스스로 생각하게 만드는 튜터로 쓰라고 해요. 이를 위한 프롬프트 여섯 개를 복사해서 쓸 수 있게 제공해요. 마지막 프롬프트는 대화에서 드러난 약점을 바탕으로 다음 날, 3일 뒤, 일주일 뒤에 다시 떠올려 보는 복습 계획을 만들어 줘요."
+    },
+    {
+      "id": "dank-koe-fix-life-in-1-day",
+      "date": "2026-12-10",
+      "title": "What I Learned from Dank Koe: How to Fix Your Entire Life in 1 Day",
+      "url": "https://x.com/bruteforcearete/status/2130585523592798391",
+      "topics": [
+        "자기계발·동기부여"
+      ],
+      "difficulty": "쉬움",
+      "easy_summary": [
+        "Why is it so hard to change our lives? Maybe the problem is not a lack of discipline. Maybe we try to change our habits without changing the person behind them.",
+        "The first lesson is: do not just change your habits. Change your identity (who you believe you are). A person who exercises often does not fight a battle every morning. For that person, exercise is just part of who they are. A writer writes. An athlete trains. So instead of asking, \"How do I lose 10 kg?\" ask, \"What would a healthy person do every day?\"",
+        "The second lesson: your actions show what you really want. You may say you want to build a business, but you spend hours scrolling. Why? Maybe the habit protects you from something. Putting things off may protect you from criticism. A safe job may protect you from uncertainty (not knowing what will happen). So ask yourself, \"What am I getting from this habit?\"",
+        "Your identity can also stop you. Many people say things like \"I'm not good at math\" or \"I'm not creative.\" Over time, they start to believe these are facts, and they avoid chances to change.",
+        "Your goals also change what you see. Two people walk through the same city. One wants to start a business. The other wants to find a job. They notice very different things.",
+        "The writer likes one exercise called an anti-vision (a future you do not want). Imagine an average Tuesday five years from now, if you keep living exactly as you do today. Where do you wake up? How does your body feel? What is your money situation like? Then think about ten years. Sometimes we change because we finally see the future we do not want.",
+        "You can also see your life like a video game with six parts: your anti-vision, your vision, a one-year goal, a one-month project, daily actions, and rules you will not break.",
+        "At the end, the writer suggests a one-day reset. In the morning, put your phone away and answer honest questions about your life. During the day, set reminders to notice your autopilot (doing things without thinking). In the evening, write down the life you want to build and three actions you can start tomorrow.",
+        "The last message: a new planner or habit tracker will not change your life if you never question the beliefs and identity behind your actions. A better question is not \"What do I want to achieve?\" but \"Who do I need to become?\""
+      ],
+      "expressions": [
+        {
+          "en": "identity",
+          "ko": "정체성"
+        },
+        {
+          "en": "anti-vision",
+          "ko": "내가 되고 싶지 않은 미래의 모습"
+        },
+        {
+          "en": "autopilot",
+          "ko": "생각 없이 자동으로 움직이는 상태"
+        }
+      ],
+      "korean_summary": "습관만 바꾸려 하지 말고 \"그런 사람이 되는 것\", 즉 정체성부터 바꾸라는 내용이에요. 우리의 행동은 스스로 인정하지 않은 숨은 목표를 따르고 있을 수 있다고 해요. 5년 뒤에도 지금처럼 산다면 어떤 모습일지 구체적으로 그려 보는 anti-vision 연습을 소개해요. 그리고 인생을 게임처럼 나누는 방법도 알려줘요. 비전, anti-vision, 1년 목표, 한 달 프로젝트, 매일의 행동, 지켜야 할 규칙의 여섯 가지예요. 마지막에는 하루를 정해 아침, 낮, 저녁에 질문으로 삶을 돌아보는 리셋 방법을 제안해요."
+    }
+  ]
+}
