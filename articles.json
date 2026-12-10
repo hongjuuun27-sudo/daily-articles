@@ -5,6 +5,40 @@
   },
   "articles": [
     {
+      "id": "snow-flies-survive-freezing",
+      "date": "2026-12-11",
+      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "topics": [
+        "과학"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "Imagine running on snow below 0°C with no jacket. Tiny snow flies do exactly that. In the early 2000s, scientist Marco Gallio was skiing in northern Sweden when he saw small black dots running fast across the snow. They were snow flies. Most insects sleep through winter (a state called dormancy), but snow flies stay active until they actually freeze. When they can choose, they even seem to prefer temperatures below zero.",
+        "Why is cold so dangerous? Cold can make proteins in cells unfold and stick together. But the biggest danger is ice. When water freezes, ice crystals grow out from one tiny first crystal. These big, sharp crystals can cut through cell walls (membranes) and break cells open. So an animal must either avoid ice or find a way to survive it.",
+        "Other insects have clever tricks, but they all rest during winter. Emerald ash borer larvae (baby insects) fill their blood with glycerol, a kind of natural antifreeze. In cold Winnipeg, Canada, some survive minus 52°C, and their blood has twice as much glycerol as larvae in warmer Ontario. The Antarctic midge loses about 70% of its body water, so little water is left to turn into ice. The Alaskan red flat bark beetle larva turns its remaining water into \"glass\": solid, but without sharp crystals. It can survive minus 100°C. As one physicist said, \"It's like something out of a horror movie.\"",
+        "Snow flies are different: they don't pause at all. Surprisingly, they are not very good with ice. They freeze at about minus 8°C. If one leg starts to freeze, a snow fly will cut off its own leg so the ice can't spread to the rest of its body. As one scientist explained, their secret is not surviving colder temperatures. It is being able to keep moving when other insects can't.",
+        "To find out how, a team of scientists read the snow fly's genome (all of its DNA) and compared it with other insects. They found some very active genes that matched nothing in the databases. Then they used the AI tool AlphaFold to predict the shapes of the proteins these genes make. The shapes looked like the antifreeze proteins of Antarctic fish, which stay active in icy water all year. These proteins grab tiny ice crystals and stop them from growing. The fly also has genes for insect antifreeze proteins, some of which are 100 times stronger than the fish ones.",
+        "The flies may also borrow tricks from warm-blooded animals. Some of their genes look like the ones hibernating mammals, like the Arctic ground squirrel, use to make heat in special \"brown fat.\" No other insect in its group is known to make its own heat. Gallio guesses the flies might make short bursts of warmth, just enough to escape under the snow in an emergency. Their cells may also feel less stress from cold: one key stress sensor is about 35 times less sensitive than in fruit flies, mice, and humans.",
+        "But these are still ideas (hypotheses), not proof. In a first test, fruit flies given the snow fly's antifreeze genes survived better below zero. Other scientists, like Katie Marshall, want more direct proof, such as measuring the freezing point of the flies' blood and showing that their mitochondria (the energy parts of cells) really make heat. The big lesson: very different animals, like insects and fish, can evolve similar answers to the same problem — staying alive without freezing."
+      ],
+      "expressions": [
+        {
+          "en": "by all accounts",
+          "ko": "누가 봐도, 모든 면에서 보면 (\"They should be dead, by all accounts.\")"
+        },
+        {
+          "en": "self-amputate",
+          "ko": "(몸의 일부를) 스스로 잘라내다"
+        },
+        {
+          "en": "a tour de force",
+          "ko": "놀라운 솜씨, 역작 (여기선 '추위 적응의 결정판')"
+        }
+      ],
+      "korean_summary": "영하의 눈 위를 뛰어다니는 '스노 플라이'라는 작은 곤충 이야기예요. 다른 곤충들은 부동액(글리세롤), 탈수, 몸속 물을 '유리'로 만드는 방법으로 겨울에 잠든 채 버티지만, 스노 플라이는 영하에서도 계속 활동해요. 과학자들이 유전체를 분석하고 AI(AlphaFold)로 단백질 모양을 예측해 보니, 남극 물고기와 비슷한 부동 단백질, 동면하는 포유류처럼 열을 내는 데 관련된 유전자, 추위 스트레스에 둔감한 센서가 발견됐어요. 아직은 가설 단계라 추가 실험이 필요해요."
+    },
+    {
       "id": "linguist-ai-language",
       "date": "2026-12-10",
       "title": "How to Use AI to Learn a Language, Not Replace People: A Linguist's Perspective",
