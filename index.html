@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light">
   <title>오늘의 영어 아티클</title>
+  <meta name="theme-color" content="#1f5a4a">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="오늘의 영어 아티클">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%231f5a4a%22/><text x=%2216%22 y=%2222%22 font-family=%22Georgia%22 font-size=%2216%22 fill=%22white%22 text-anchor=%22middle%22>Aa</text></svg>">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -25,5 +32,32 @@
   </footer>
 
   <script src="app.js"></script>
+  <script>
+    (function () {
+      if (!("serviceWorker" in navigator)) return;
+      var refreshing = false;
+      var hadController = !!navigator.serviceWorker.controller;
+      navigator.serviceWorker.addEventListener("controllerchange", function () {
+        // The first claim only starts controlling this visit. A later claim
+        // means an updated worker took over; reload so the new shell is used.
+        if (!hadController) {
+          hadController = true;
+          return;
+        }
+        if (refreshing) return;
+        refreshing = true;
+        window.location.reload();
+      });
+      navigator.serviceWorker.register("sw.js", { scope: "./" }).then(function (reg) {
+        function lookForUpdate() {
+          if (reg.update) reg.update();
+        }
+        document.addEventListener("visibilitychange", function () {
+          if (document.visibilityState === "visible") lookForUpdate();
+        });
+        lookForUpdate();
+      }).catch(function () {});
+    })();
+  </script>
 </body>
 </html>
