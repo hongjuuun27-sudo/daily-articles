@@ -5,6 +5,44 @@
   },
   "articles": [
     {
+      "id": "topological-conductor-chip-wires",
+      "date": "2026-12-12",
+      "title": "The Future of Transistor Wires Is the Topological Conductor",
+      "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+      "topics": [
+        "반도체·공정"
+      ],
+      "difficulty": "도전",
+      "easy_summary": [
+        "What if a wire could get better as it gets smaller? Inside every computer chip, tiny copper wires called interconnects (the \"roads\" that connect transistors to other parts of the chip) are now so thin that they are starting to slow chips down. Scientists think a strange group of materials called topological conductors may solve this. These materials actually carry electricity better when they get thinner.",
+        "Why does copper have a problem? An electron in copper can travel about 40 nanometers before it hits something. When a wire is much wider than that, \"electrons don't know they are in a wire,\" says Judy Cha, a materials scientist at Cornell University. But below 40 nm, electrons start to bump into the wire's surfaces. This raises the resistance (how hard it is for electricity to flow). Today's smallest copper interconnects are about 11 nm, says Ching-Tzu Chen, who leads interconnect research at IBM. At 10 nm and below, copper makes chips use more power and make more waste heat. Other metals, like ruthenium, can help for a while, but every normal metal hits the same wall in the end.",
+        "How are topological conductors different? Normal wires carry electrons mostly through their inside. Topological conductors carry many electrons along their surface, because of special \"surface states\" (caused by a link between how an electron moves around an atom and its spin). These surface electrons keep moving even if the inside of the wire has flaws. When the wire gets thinner, it has more surface compared to its volume, so it conducts better. In Chen's words, these materials \"reverse the scaling trend.\"",
+        "The new result comes from a Stanford team led by electrical engineer Eric Pop, published in the journal Nature on 26 November. They grew thin films of niobium phosphide (NbP) on wafers and carved them into nanowires, using methods that fit normal chip-making. Wires about 9 nm wide had lower resistivity than any known 3D material at that size. And, as the team hoped, the resistivity kept going down as the wires got smaller, down to about 6 nm wide. Pop says these are \"by far the smallest wires of this type\" made with industry-friendly methods.",
+        "Stanford is not alone. IBM has studied cobalt silicide (CoSi) since 2020. In June, IBM showed wafer-scale CoSi wires whose resistivity dropped by 80 percent when made smaller than about 100 nm, and it made wires about 10 nm wide. Samsung is testing molybdenum phosphide films, which also improve as they get thinner. Cha's group reported niobium arsenide wires in July, and a Hong Kong team used CoSi wires to run a small test circuit (a ring oscillator) in August.",
+        "But there are real doubts. Cha says the Stanford data are impressive, but their best samples included a layer of pure niobium, which is not a topological conductor. So the improvement might come from ordinary niobium, not from topological behavior. Another big question: lab tests often use perfect samples at low temperatures, while real chips are hot and chip-making is very harsh. Which material is best is also unclear. IBM has found 20 to 50 promising materials, but only two have been tested at wafer scale, and checking CoSi alone took five years.",
+        "So when will this matter? Chen expects chip wires to reach the 10 nm breaking point in about 3 to 5 years. First, other normal metals may replace copper. After that, topological conductors will be needed. For now, she says, the field is still \"at its infancy\" (at a very early stage)."
+      ],
+      "expressions": [
+        {
+          "en": "reverse the trend",
+          "ko": "흐름(경향)을 뒤집다"
+        },
+        {
+          "en": "speed-throttling",
+          "ko": "속도를 떨어뜨리는"
+        },
+        {
+          "en": "looming",
+          "ko": "(위기 등이) 다가오고 있는"
+        },
+        {
+          "en": "at its infancy",
+          "ko": "아직 걸음마(초기) 단계인"
+        }
+      ],
+      "korean_summary": "칩 안에서 트랜지스터를 잇는 구리 배선(인터커넥트)은 10nm 이하로 가늘어지면 저항이 크게 늘어 전력과 열 문제가 생긴다. 표면으로 전자가 잘 흐르는 '위상 전도체'는 오히려 가늘수록 전도가 좋아져 대안으로 주목받는다. 스탠퍼드 팀은 공정 호환 방식으로 약 9nm 폭 NbP 나노와이어를 만들어 매우 낮은 비저항을 보였지만, 순수 니오븀 층 때문일 수 있다는 반론도 있다. IBM·삼성도 CoSi, MoP 등을 연구 중이며, IBM 연구자는 3~5년 안에 10nm 한계에 닿을 것으로 보지만 이 분야는 아직 초기 단계라고 말한다."
+    },
+    {
       "id": "snow-flies-survive-freezing",
       "date": "2026-12-11",
       "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
