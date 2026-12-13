@@ -5,6 +5,41 @@
   },
   "articles": [
     {
+      "id": "1579-bestseller-thousand-notable-things",
+      "date": "2026-12-13",
+      "title": "This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs",
+      "url": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/",
+      "topics": [
+        "역사"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "Imagine scrolling through a feed: a trick to keep wine from going bad, a story about a loyal dog, a way to fix broken glass, a cure for acne, a weight-loss tip, a cake recipe, and your horoscope (a reading of your future from the stars). Sounds like TikTok or Instagram, right? But it is a book from 1579. Historian James Fox of the University of Glasgow tells its story.",
+        "The book is A Thousand Notable Things, by the English writer Thomas Lupton. It has about 1,000 short pieces in random order, one after another: \"life hacks\" (clever tips) for the home, shocking stories, and recipes. Can't sleep? Rub your forehead with a mix of poppy and henbane seeds. Think someone put a spell on you? Put a feather pen filled with mercury under your pillow. And did you know a robin covers a dead person's face with moss? (That is an old folk story.)",
+        "Lupton knew why people liked short pieces. In his preface (the opening note of a book), he said that reading many bits of \"strangeness and variety\" was better than being \"fed too long with one food\" by reading whole books. Readers agreed. The book had at least 33 editions. It stayed in print from the late 1500s, when Francis Drake sailed around the world, until at least 1827, the year the first known photograph was taken. That is about 250 years.",
+        "It was part of a popular trend called \"books of secrets.\" These how-to books started in Italy and spread across Europe from the 1500s to the 1700s. They taught everything from makeup and alchemy (old attempts to turn cheap metals into gold) to making beer and keeping bees. They promised to reveal hidden \"secrets\" about how nature works, and historians now say they really influenced the science of their time.",
+        "Did the tips work? Not always. The book said, for example, that sleeping on your right side while pregnant meant you would have a boy. Some tips were even dangerous: henbane and mercury are very poisonous. But working was not the whole point. People enjoyed the wonder, curiosity and fun. Also, much of it was cutting-edge (the newest knowledge) at the time. Lupton's favorite source was Antoine Mizauld, a Paris astronomer and doctor who advised a French queen.",
+        "How do we know what readers liked? They marked their own copies. A 1612 copy at the University of Glasgow has small crosses next to passages about trouble walking, heart problems, ulcers (painful sores), eating meat and stomach problems. Maybe the owner had diet problems or gout (a painful joint disease). A book collector named Frances Wolfreston underlined cures for gout. Another reader in 1706 marked 38 passages, mostly medical, like cures for headaches, toothaches, sore throats and sleep problems. One copy in London marks only a few things, including a strange story: a German farmer died in terrible pain, and a surgeon found pieces of wood and four steel knives inside him. People blamed the devil.",
+        "The fear of \"brain rot\" is not new either. In the 1500s, some critics worried about cheap mass entertainment, distraction and too much information, just as people worry about TikTok today. But Lupton was more hopeful. He collected small pieces from many books and wrote in plain English instead of scholarly Latin. This gave ordinary people knowledge that once needed a whole library.",
+        "Fox's conclusion: these old books show both how strange the past was and how some human concerns never change. That mix of \"same and different\" is what makes history so exciting. Researchers in Glasgow and Germany are studying these books, and an exhibition at the Mitchell Library in Glasgow will show them from January to March 2027. And maybe, Fox jokes, they can even give you a handy hack for your next headache."
+      ],
+      "expressions": [
+        {
+          "en": "life hack",
+          "ko": "생활 꿀팁, 일상을 편하게 해 주는 요령"
+        },
+        {
+          "en": "bite-size",
+          "ko": "한입 크기의, 짧고 간단한 (bite-size morsels: 짤막한 정보 조각)"
+        },
+        {
+          "en": "brain rot",
+          "ko": "뇌가 썩는 듯한 상태, 가벼운 콘텐츠를 너무 많이 볼 때 생긴다고 걱정하는 것"
+        }
+      ],
+      "korean_summary": "1579년 영국 작가 토머스 럽턴의 『천 가지 주목할 만한 것들(A Thousand Notable Things)』은 생활 꿀팁, 신기한 이야기, 요리법, 민간요법 등 약 1,000개의 짧은 글을 무작위로 엮은 책으로, 약 250년 동안 33판 이상 찍힌 베스트셀러였어요. 효과가 없거나 독성 있는 처방도 있었지만 사람들은 호기심과 재미로 읽었고, 남아 있는 책의 표시를 보면 주로 건강 처방에 관심이 있었어요. 그때도 '뇌가 썩는다'는 걱정이 있었지만, 럽턴은 라틴어 대신 쉬운 영어로 평범한 사람들에게 지식을 전했어요. 글쓴이는 이런 책이 과거의 낯섦과 변하지 않는 인간의 관심을 함께 보여 준다고 말해요."
+    },
+    {
       "id": "topological-conductor-chip-wires",
       "date": "2026-12-12",
       "title": "The Future of Transistor Wires Is the Topological Conductor",
