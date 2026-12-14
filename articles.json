@@ -5,6 +5,41 @@
   },
   "articles": [
     {
+      "id": "end-of-travel-golden-age",
+      "date": "2026-12-14",
+      "title": "The end of travel: A dispatch from the end of travel’s brief, troubled golden age",
+      "url": "https://aeon.co/essays/a-dispatch-from-the-end-of-travels-brief-troubled-golden-age",
+      "topics": [
+        "여행",
+        "철학"
+      ],
+      "difficulty": "도전",
+      "easy_summary": [
+        "Can travel be an addiction? The writer Henry Wismayer thinks it was for him. In this personal essay (written in December 2021, during the COVID pandemic), he opens an old shoebox full of things from his first big trip: a photo of himself at 19 on a beach in Thailand, old maps, money, and flyers from backpacker bars. Then he asks a hard question: why did he need to travel so much?",
+        "In 2000, after high school, he backpacked from Cairns in Australia through Southeast Asia to Bangkok. At home in England he often felt bored, angry at the world, and very worried about his health, even about illnesses he didn’t have. But on the road, his worries disappeared. Moving from bus to bus, he felt free. He says his need to move was not just “wanderlust” but “dromomania” (an obsessive urge to keep traveling).",
+        "He found one reason in memory science. New experiences stay in our memory more clearly. He describes a 2016 study: mice remembered where food was hidden for about one hour. But when they were put in a box with a new kind of floor, they remembered it for up to 24 hours. A brain area called the locus coeruleus releases dopamine (a “feel-good” chemical) when something is new, and this makes memories stronger. Wismayer says he became “a mouse forever in search of a new floor.”",
+        "His travels happened during what he calls travel’s “golden age.” International tourist arrivals grew from 700 million in 2000 to almost 1.5 billion in 2019. Cheap airlines like EasyJet and Ryanair made a weekend in Paris or Rome cost about $60. Many people started to believe that a good life must be a well-traveled life. He visited around 100 countries and became a travel writer. He also took big risks: in the Amazon, a four-year-old girl accidentally fired a loaded shotgun near him, and in 2010 he caught typhoid, dengue fever, and a parasite disease within six months.",
+        "Then he reveals the deeper reason. His father died of cancer at 32, when the author was only four. As he got close to that age, he became sure he would also die young. So he traveled to fill his life with as many sharp memories as possible, as if this could make time longer. On a trek in the Indian Himalayas, near the Kuari Pass, he imagined seeing his father waiting for him. That evening, he cried about his dad for the first time in years.",
+        "Over time, he began to doubt his way of living. Selfies, influencers, and smartphone maps took away the surprise of travel. The psychologist Daniel Kahneman showed that our “experiencing self” (how we feel in the moment) and our “remembering self” (the story we tell later) are different, and memory changes and decorates the truth. So collecting memories may not really make us happy. He also saw the costs: he neglected his friends and his partner, flying creates a lot of carbon emissions, and the Thai island from the movie The Beach was damaged by tourists and closed.",
+        "In the end, becoming a father (his daughter was born in 2012 and his son in 2015) and living past his father’s age calmed him down. He started to revisit places he loved and accepted that he would never see everywhere. Then the pandemic stopped travel completely. His lesson: chasing new experiences is like other addictions, exciting but not truly satisfying. “Travelling is wonderful,” he writes, “but it is not the same as contentment” (deep, calm happiness)."
+      ],
+      "expressions": [
+        {
+          "en": "itchy feet",
+          "ko": "어디론가 떠나고 싶어 근질근질한 마음"
+        },
+        {
+          "en": "a rite of passage",
+          "ko": "어른이 되며 거치는 통과의례"
+        },
+        {
+          "en": "It is not the same as contentment.",
+          "ko": "그것이 마음의 만족(행복)과 같은 것은 아니다."
+        }
+      ],
+      "korean_summary": "여행 작가 헨리 위즈메이어가 19살 첫 배낭여행의 추억 상자를 열며, 자신이 왜 그토록 여행에 집착했는지 돌아보는 에세이예요. 새로운 경험이 기억을 더 선명하게 만든다는 뇌과학, 32살에 암으로 돌아가신 아버지처럼 일찍 죽을 거라는 두려움이 그 이유였어요. 하지만 셀카·인플루언서 문화, 기억은 실제 경험을 꾸민다는 카너먼의 연구, 환경 문제를 보며 회의를 느꼈고, 아이를 낳고 팬데믹을 겪으며 '여행은 멋지지만 만족과 같지는 않다'는 결론에 이릅니다."
+    },
+    {
       "id": "1579-bestseller-thousand-notable-things",
       "date": "2026-12-13",
       "title": "This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs",
