@@ -5,6 +5,42 @@
   },
   "articles": [
     {
+      "id": "psyche-become-the-person-you-want-to-be",
+      "date": "2026-12-15",
+      "title": "How to become the person you want to be",
+      "url": "https://psyche.co/guides/how-to-become-the-person-you-want-to-be",
+      "topics": [
+        "심리",
+        "자기계발·동기부여"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "Here is a surprising fact: in a survey of 25,000 runners by the app Strava, most said the alarm is the worst moment of their day. They don't love getting up. And yet 57% of them never hit the snooze button. How? Not with more motivation. They turned getting up into a habit. This Guide, by Eike Buabang, a brain scientist at Trinity College Dublin, explains how to use your brain's habit machinery to close the gap between what you plan to do and what you actually do.",
+        "First, what is a habit? It is not just something you do often. It is an action your brain starts automatically when it sees a certain cue (a signal, like a time, a place, or a feeling). A big 2024 review found that habits predict our behavior better than our beliefs, emotions, or attitudes.",
+        "Your brain has two systems. The goal-directed system lives in the prefrontal cortex (the front part of the brain, behind your forehead). It plans and makes careful choices, but it is slow and uses a lot of energy. When you are tired or stressed, it gets weak. The habit system lives in the basal ganglia (older parts deep in the middle of the brain). It is fast and cheap, links cues to well-practised actions, and does not care about your long-term goals. So the trick is not to fight the habit system, but to train it to work for you.",
+        "Trap number one is the 'fresh-start effect'. At the start of a new plan, you feel full of energy, and your deliberate system does all the work. But if you just push with willpower every day, the behavior never becomes automatic. Willpower gets tired. That is why so many New Year's resolutions die by February.",
+        "So how do you build a habit? 1) Break the routine into 'nodes'. A whole 5K run or a whole healthy dinner never becomes fully automatic. Only small parts do: the walk into the kitchen, the feeling that you will be happy afterwards. 2) Build the entry point first. Write one sentence: 'When [a specific cue], I will immediately [a small first action].' For example: 'When I get into bed, I will immediately pick up the book on my nightstand.' You only promise the first step, not the whole routine. If your days are chaotic (for example, when you travel), use a cue that happens every day anywhere, like boiling the kettle or your feet touching the floor in the morning. 3) Choose consistency over frequency. Three repetitions in the same conditions build a stronger link than five in different places and times. A 2023 study of tens of millions of gym visits and hospital handwashing events found that the main sign of a habit is predictability: the same time, or the same event before it.",
+        "4) Forget the '21 days' myth. There is no magic number. The same 2023 study found that handwashing (one simple action) can become a habit in a few weeks, but going to the gym (packing a bag, driving, starting, recovering) takes months. Signs of progress are small: you argue with yourself less, you notice you have already started, or a missed day feels strange. If it still feels as hard as day one after several months, make the cue more stable or make the routine smaller, like five pages instead of a whole chapter.",
+        "What about breaking bad habits? Avoiding the cue (like keeping junk food out of the house) works, but you cannot avoid cues forever. Willpower (stopping the urge) fails when you are stressed or tired. The strongest method is to build a competing habit. First, add a little friction, like logging out of an app so you must type your password. That pause shows you the cue and the need behind the habit: a break, relief, or stimulation. Then give yourself a new action that meets the same need, like a short walk instead of grabbing your phone. And if you slip, treat it as 'design data', not a sign that you are a bad person. Ask what went wrong (bad sleep? too much work?) and change one thing in your environment.",
+        "There is a twist at the end. Habits help you stay consistent, but they stop you from getting better. Once something is on autopilot, you stop noticing mistakes, and you plateau (stop improving). The author explains that dopamine is a learning signal that slowly ties the cue to the action. To reach mastery, you must sometimes break your own habits on purpose, which is called deliberate practice. Tiger Woods rebuilt his golf swing after winning the 1997 Masters, struggled in 1998, and then played the best golf in history. The author's conclusion: change is not a test of character, it is an engineering problem, and engineering problems have solutions."
+      ],
+      "expressions": [
+        {
+          "en": "the intention-action gap",
+          "ko": "하려고 마음먹은 것과 실제로 하는 것 사이의 차이"
+        },
+        {
+          "en": "When I get into bed, I will immediately pick up the book.",
+          "ko": "침대에 들어가면 바로 책을 집어 든다. (‘When ~, I will immediately ~’ 실행 의도 문장)"
+        },
+        {
+          "en": "treat a lapse as design data",
+          "ko": "한 번 무너진 것을 실패가 아니라 설계를 고칠 자료로 여기다"
+        }
+      ],
+      "korean_summary": "인지신경과학자 에이케 부아방이 '마음먹은 대로 행동하지 못하는 이유'를 뇌의 두 시스템(느리고 에너지가 많이 드는 목표 시스템 vs 빠르고 자동인 습관 시스템)으로 설명하는 가이드예요. 의지력만으로 버티지 말고, 루틴을 작은 단계로 나누고, '~하면 바로 ~한다'로 시작 신호를 정하고, 같은 조건에서 반복하라고 해요. '21일 법칙'은 근거 없는 얘기이고, 나쁜 습관은 같은 욕구를 채우는 새 습관으로 바꿔야 한대요. 마지막엔 습관이 실력 향상을 막는 역설과 의도적 연습 이야기로 마무리해요."
+    },
+    {
       "id": "end-of-travel-golden-age",
       "date": "2026-12-14",
       "title": "The end of travel: A dispatch from the end of travel’s brief, troubled golden age",
