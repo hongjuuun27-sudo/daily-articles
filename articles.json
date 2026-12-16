@@ -5,6 +5,40 @@
   },
   "articles": [
     {
+      "id": "quanta-superfast-spinning-asteroids",
+      "date": "2026-12-16",
+      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "topics": [
+        "우주",
+        "과학"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "Imagine a space rock 2.5 kilometers wide that spins around once every 4 minutes. Scientists said rocks like this should not exist. They should fly apart, like pizza dough that you spin too fast. But astronomers just found dozens of them. This Quanta Magazine article by Robin George Andrews explains why these 'superfast rotators' are a puzzle, and why the answer could matter for protecting Earth.",
+        "First, the old rule. Most asteroids are thought to be 'rubble piles': not one solid rock, but many smaller rocks loosely held together by gravity, a bit like a children's ball pit. So scientists had a rule of thumb (a simple rule from experience): if an asteroid spins faster than once every 2.2 hours, it must be small, no bigger than about 150 to 200 meters. A bigger rubble pile spinning that fast would be torn apart. Since the mid-1990s, astronomers could not find any asteroid larger than 1 kilometer breaking this 'spin barrier'. Only a few exceptions were known.",
+        "Why do asteroids spin at all? A crash with another asteroid can start it. Often it is sunlight: one side gets hot in the Sun, then turns into the dark and releases that heat into space. This works like a tiny rocket engine and can slowly make the asteroid spin faster.",
+        "Then a new telescope changed the picture. The Vera C. Rubin Observatory, on a mountain in Chile, has a huge field of view and can see very faint objects. It is expected to find about 3.7 million new asteroids in the next ten years. Even in its early test images, a team (Dmitrii Vavilov, Sarah Greenstreet, and Siegfried Eggl) found 66 asteroids spinning faster than once every 2.2 hours. Almost all are bigger than 150 meters. Two are giants: one is about 2 kilometers long and spins once every 5.34 minutes; the other is 2.5 kilometers across and spins once every 4.18 minutes. That makes it the largest ultrafast spinning asteroid ever found. The results are in a preprint (a paper not yet reviewed by other scientists).",
+        "So what are they made of? From their color, the two giants look like C-type asteroids, which are rich in carbon and clay-like minerals. Such asteroids are usually crumbly. Spacecraft that touched them found surfaces as soft as cappuccino foam. But to survive this much spinning, these rocks must be very strong. One idea: they are broken pieces from the inside of big early 'baby planets'. When young planets form, heat can melt their insides. Heavy metal like iron sinks to the center, and lighter rock floats to the top (this is called planetary differentiation). The result is strong layers: a crust, a mantle, and a core. The big asteroid Vesta has these layers. If two such bodies crashed long ago, solid chunks of their insides could have flown off into space and become today's fast spinners. So these rocks may also teach us how planets like Earth were built.",
+        "Why does this matter for us? In 2022, NASA's DART spacecraft hit the asteroid Dimorphos to test if we could push a dangerous asteroid off course. Dimorphos was a rubble pile, so the crash threw out a big spray of rocks. That spray worked like an extra rocket push, and the asteroid moved more than expected. But hitting a strong, solid rock would make less spray and a weaker push, so we might need several spacecraft, one after another. Most asteroids are still thought to be rubble piles, but there seem to be more solid ones than we believed. The conclusion: before we try to stop a dangerous asteroid, we need to know what it is made of. If there is no time to send a scout spacecraft, a telescope can give a clue: if a big incoming asteroid breaks the spin barrier, it is probably a 'tough cookie' that needs a bigger hit."
+      ],
+      "expressions": [
+        {
+          "en": "a rule of thumb",
+          "ko": "경험에서 나온 대략적인 규칙"
+        },
+        {
+          "en": "the exception that proves the rule",
+          "ko": "규칙이 대체로 맞다는 걸 오히려 보여 주는 예외"
+        },
+        {
+          "en": "a tough cookie",
+          "ko": "아주 단단하고 만만치 않은 상대"
+        }
+      ],
+      "korean_summary": "소행성 대부분은 작은 돌들이 중력으로 느슨하게 뭉친 '잔해 더미'라서, 2.2시간보다 빨리 돌면 지름 150~200m보다 클 수 없다고 여겨졌다. 그런데 루빈 천문대의 초기 관측에서 이 한계를 넘는 소행성 66개가 발견됐고, 그중 지름 2~2.5km짜리 두 개는 4~5분에 한 바퀴씩 돈다. 연구자들은 이들이 옛 원시 행성 내부의 단단한 조각일 수 있다고 본다. 단단한 소행성은 DART처럼 충돌시켜 궤도를 바꾸기 더 어려워서, 지구 방어에도 중요한 발견이다."
+    },
+    {
       "id": "psyche-become-the-person-you-want-to-be",
       "date": "2026-12-15",
       "title": "How to become the person you want to be",
