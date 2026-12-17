@@ -5,6 +5,40 @@
   },
   "articles": [
     {
+      "id": "verge-waymo-school-buses",
+      "date": "2026-12-17",
+      "title": "Why Waymo is having a hard time stopping for school buses",
+      "url": "https://www.theverge.com/transportation/874385/waymo-school-bus-austin-safety-robotaxi",
+      "topics": [
+        "테슬라·자율주행",
+        "AI·기술"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "Self-driving cars are supposed to be safer than people. So here is a surprise: in Austin, Texas, Waymo's robotaxis drove past stopped school buses again and again, while children were getting on and off. At least 24 times since the 2025 school year started. This article from The Verge by Mack DeGeurin (February 2026) asks a strange question: why does a company famous for being careful have trouble with such a basic road rule?",
+        "Here is what happened. In December, NHTSA (the US government agency for road safety) started an investigation after Austin's biggest school district reported at least 19 cases. Passing a school bus when its stop arm (the small STOP sign that swings out from the bus) is out is illegal in all 50 US states. Waymo quickly sent a software recall (a fix sent to all its cars). But the fix did not work. At least four more cases happened after it. On January 19, a Waymo was filmed driving through the opposite lane while kids waited to cross the street to their bus. Waymo pointed out that nobody was hurt in Austin. But on January 23 in Santa Monica, California, a Waymo hit a child outside an elementary school. It slowed from 17 mph to 6 mph just before the hit, and the child had only minor injuries. It could have been much worse.",
+        "Why is this so hard? School bus stops are dangerous for every driver. NHTSA connected 61 deaths from 2000 to 2023 to cars illegally passing school buses, and almost half of the people killed were walkers under 18. The problem is the messy situation: buses sometimes stop in the middle of the road, and kids, being kids, don't always wait. Cornell Tech professor Wendy Ju says good drivers use experience and gut feeling, not just the rules from driving school. \"You actually have to make a judgment call between different things that you're supposed to do,\" she says. This kind of common sense is very hard for a robot car.",
+        "The most interesting part: Waymo may be getting worse because it is trying to drive more like a human. Waymo wants its cars to be \"confidently assertive\" (sure of themselves, not too shy), instead of driving like a careful grandparent. People have seen the cars playing looser with traffic rules. Experts worry the cars are also picking up dangerous human habits. Professor Missy Cummings of George Mason University has a technical guess. Older self-driving systems were 'modular': separate parts found objects, named them, and then followed clear safety rules. Newer 'end-to-end' systems use one big AI model that takes in everything from the sensors and decides based on patterns learned from lots of human driving. It feels more natural, but Cummings thinks it adds risk in high-stakes moments, and she calls the method \"faddish\" (popular just because it is in fashion) and \"still nascent\" (very new). Waymo says it uses a mix of both, but some people think the balance is changing.",
+        "The school district asked Waymo to stay away from schools during the times kids get on and off buses. Waymo said no and kept driving. Cummings says that is only about an hour and a half a day, \"not a heavy lift\" (not hard to do). Carnegie Mellon professor Philip Koopman wrote that Waymo is choosing \"to gamble with children's lives.\" Waymo's safety chief, Mauricio Peña, told a US Senate hearing that the company is building fixes and collecting data on bus lights in different conditions, but he did not promise to stop driving near buses meanwhile. The problem may also be bigger than Austin: Austin put cameras on every bus stop arm, so cases there get noticed, and Axios reported it also happens in Atlanta.",
+        "In the end, these cases led to three federal investigations in three months. Cummings's conclusion is simple: \"Waymo brought this on themselves.\" If Waymo had stayed out of school zones until the problem was fixed, there would be no big public investigation. The article leaves a good question to think about: should a robot car really try to drive like a human, if humans are also bad at this exact situation?"
+      ],
+      "expressions": [
+        {
+          "en": "a judgment call",
+          "ko": "정해진 규칙만으로는 안 되고 상황을 보고 내려야 하는 판단"
+        },
+        {
+          "en": "play looser with the rules",
+          "ko": "규칙을 좀 느슨하게 지키다"
+        },
+        {
+          "en": "bring something on yourself",
+          "ko": "(문제를) 스스로 자초하다"
+        }
+      ],
+      "korean_summary": "웨이모 로보택시가 미국 오스틴에서 아이들이 타고 내리는 스쿨버스를 24번 이상 그냥 지나쳤다. 소프트웨어 수정 뒤에도 문제가 계속됐고, 전문가들은 '사람처럼 자신 있게' 운전하려는 변화와 엔드투엔드 AI 방식이 원인일 수 있다고 본다. 학교 측의 등하교 시간 운행 중단 요청을 웨이모가 거절하면서 비판이 커졌다."
+    },
+    {
       "id": "quanta-superfast-spinning-asteroids",
       "date": "2026-12-16",
       "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
