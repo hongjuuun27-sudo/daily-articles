@@ -5,6 +5,39 @@
   },
   "articles": [
     {
+      "id": "nautilus-did-music-give-rise-to-language",
+      "date": "2026-12-18",
+      "title": "Did Music Give Rise to Language?",
+      "url": "https://nautil.us/did-music-give-rise-to-language-1279034",
+      "topics": [
+        "문화·예술",
+        "언어"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "Which came first in human history: music or language? Back in the 19th century, Charles Darwin wondered if music was the base that language grew from, while philosopher Herbert Spencer disagreed. Today, the same debate is still alive. Cognitive psychologist Steven Pinker argues that language evolved first to help humans survive, and music is just a cultural side effect. On the other hand, Henkjan Honing, a music cognition (how the brain understands music) professor at the University of Amsterdam, argues that music is deeply built into our biology.",
+        "To study this, scientists separate 'music' (the songs we play) from 'musicality' (our natural ability to hear, feel, and enjoy music). Honing compares it to food: every culture has different recipes, just like different kinds of music, but all humans share hunger and taste. In the same way, musicality starts with biology and then grows through culture and practice. Even animals show this. A California sea lion named Ronan became famous for bobbing her head to the beat of Earth, Wind & Fire's 'Boogie Wonderland' at age 3. When researchers tested her again in 2025 at age 15, years of practice had made her rhythm almost perfect.",
+        "Listening to a favorite song can give people 'aesthetic chills' (goosebumps from art or music) and trigger a rush of dopamine (a feel-good brain chemical), just like eating good food. That reward response is strong proof that music is tied to our biology. At the same time, people vary a lot. Some people, called 'musical anhedonics' (people who feel no pleasure from music), do not enjoy music at all. Even more surprising, some tone-deaf people cannot tell two melodies apart or hear when a song is out of tune, yet they can still tell whether the music sounds happy or sad.",
+        "To figure out whether music or language came first, Honing looks at features that belong to one but not the other. Music loves steady beats, repetition, and playing together in sync, while normal speech avoids robotic rhythm and relies on taking turns. Over the past 20 years, studies across cultures and animals have turned up surprising clues. Music around the world is more similar than experts once thought: most traditions divide scales into about five to seven evenly spaced notes. Scientists are also comparing humans with apes and birds, and Honing wants to study 'timbre' (sound color—what makes a flute sound different from a trumpet) next, since animals and human speech rely heavily on it, yet listeners barely notice it when recognizing a song.",
+        "Finally, brain research shows that music and speech travel along mostly separate pathways in the brain—for example, different areas handle melody and lyrics. That helps explain why people with dementia or language loss can still remember songs from their youth. Music can also release dopamine and endorphins to ease pain. Researchers at Harvard Medical School have even tested musical therapies to help people with aphasia (loss of the ability to speak) or stuttering regain control of speech. Although more proof is still needed, Honing says he is now less skeptical that music might help repair lost language."
+      ],
+      "expressions": [
+        {
+          "en": "give rise to",
+          "ko": "~을 낳다, ~의 기원이 되다"
+        },
+        {
+          "en": "in synchrony / in sync",
+          "ko": "박자를 맞춰, 동시에 어우러져"
+        },
+        {
+          "en": "tip the scales",
+          "ko": "형세를 기울이다, 결정적인 영향을 미치다"
+        }
+      ],
+      "korean_summary": "음악과 언어 중 무엇이 먼저 진화했을까? 암스테르담대 음악인지학자 헹크얀 호닝(Henkjan Honing)은 음악이 단순한 문화적 부산물이 아니라 인간의 생물학적 본성에 뿌리를 두고 있다고 말한다. 리듬에 맞춰 고개를 흔드는 바다사자 로난, 음치여도 음악의 감정은 느끼는 사람들, 전 세계 음악이 비슷하게 5~7음계를 쓰는 이유, 그리고 뇌에서 음악과 언어가 다른 경로로 처리돼 실어증·말더듬 치료에 음악이 쓰이는 연구까지 흥미롭게 풀어낸다."
+    },
+    {
       "id": "verge-waymo-school-buses",
       "date": "2026-12-17",
       "title": "Why Waymo is having a hard time stopping for school buses",
