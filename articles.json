@@ -5,6 +5,39 @@
   },
   "articles": [
     {
+      "id": "debate-me-doesnt-work",
+      "date": "2026-12-19",
+      "title": "‘Debate me!’ doesn’t work. Here are better ways to disagree – and maybe change minds",
+      "url": "https://theconversation.com/debate-me-doesnt-work-here-are-better-ways-to-disagree-and-maybe-change-minds-280403",
+      "topics": [
+        "비판적 사고",
+        "소통"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "Have you noticed how online 'debates' almost never change anyone's mind? On social media, popular videos have titles like 'I destroy...' or 'owns...', focusing on shouting matches and clever one-liners made to go viral. Even a communications professor, Lisa Pavia-Higel, admits that traditional debate is now broken as a way to explore ideas or persuade people. When she teaches the classic 1858 Lincoln-Douglas debate format, students still ask when they get to 'really' debate—meaning the harsh fighting they see online. Research shows that changing minds is still possible, but it takes understanding and teamwork, not competition.",
+        "Why have disagreements become so personal and angry? Political scientist Lilliana Mason explains that political parties are no longer just about policies. Instead, they have turned into a 'mega-identity' (a giant group label that stacks race, class, religion, and values into one team). Today, conservative and liberal can feel like two separate cultures. Because politics is now tied to who people are and their deepest sense of right and wrong, hearing an opposite opinion feels like a personal attack. People naturally get defensive to protect themselves and their group.",
+        "Avoiding tough topics completely can hurt our relationships, so what works better? The author recommends 'deep canvassing' (a research-backed conversation method first used by volunteers going door-to-door for local votes). First, pick a topic you can actually stay calm about. Next, invite the other person warmly and casually—for example, 'I'm curious about why you think that way. Care to talk about it?' If they agree, ask where they stand on a 1-to-10 scale and why. At first, they may repeat angry talking points from the news. Do not interrupt or say 'Well, actually...'—that triggers defensiveness and shuts down the talk.",
+        "The key step is moving from slogans to personal stories. Journalist Mónica Guzmán suggests asking questions like 'What shaped your views on this?' Listen for a shared value—such as wanting fair elections or keeping people safe—and connect it to a real story from your own life. For instance, instead of arguing over voter ID laws, you might share how hard it was to gather old marriage and divorce papers just to get a REAL ID, and wonder aloud how to keep voting both secure and accessible. Surprisingly, this method skips charts and statistics. Why? Because of 'motivated numeracy' (our habit of twisting or rejecting numbers that clash with our beliefs, often calling them 'fake news').",
+        "At the end, deep canvassers ask if the person's 1-to-10 rating moved at all. One short chat rarely causes a huge shift—after all, Lincoln and Douglas spent 21 hours debating their issues. Still, a calm, respectful talk with someone who disagrees can stay in a person's mind long after it ends. Replacing competitive 'point scoring' with curious storytelling will not fix everything overnight, the author concludes, but with patience and practice it can build empathy and slowly break down the walls between us."
+      ],
+      "expressions": [
+        {
+          "en": "put someone on the spot",
+          "ko": "누군가를 난처하게 만들다, 갑자기 대답을 강요하다"
+        },
+        {
+          "en": "sidestep a tough topic",
+          "ko": "까다로운 주제를 슬쩍 피해 가다"
+        },
+        {
+          "en": "motivated numeracy",
+          "ko": "동기화된 수리력 (자기 신념에 맞게 통계나 숫자를 편향적으로 해석하는 경향)"
+        }
+      ],
+      "korean_summary": "소셜미디어에서 흔히 보는 '누구를 박살 냈다' 식의 토론은 사람들의 마음을 바꾸지 못하고 오히려 양극화만 키운다. 정치적 입장이 개인의 정체성('거대 정체성')과 묶이면서 반대 의견이 곧 인신공격처럼 느껴지기 때문이다. 커뮤니케이션학 교수인 저자는 이기기 위한 토론 대신, 1~10점 척도로 상대의 생각을 묻고 방해하지 않고 들은 뒤 통계보다 개인적인 경험과 공통의 가치를 나누는 '심층 대화(deep canvassing)' 방식을 제안한다."
+    },
+    {
       "id": "nautilus-did-music-give-rise-to-language",
       "date": "2026-12-18",
       "title": "Did Music Give Rise to Language?",
