@@ -5,6 +5,39 @@
   },
   "articles": [
     {
+      "id": "bbc-four-hours-sleep",
+      "date": "2026-12-20",
+      "title": "The people who only need four hours' sleep",
+      "url": "https://www.bbc.com/future/article/20261029-the-people-who-only-need-four-hours-sleep",
+      "topics": [
+        "건강",
+        "과학"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "Imagine going to bed at 10 p.m., waking up at 4:30 a.m. wide awake, walking your dog, working out for an hour, and finishing 90 minutes of work before 8 a.m.—all without feeling tired. That is daily life for Aimee Pugh Bernard, an immunology professor at the University of Colorado. Sometimes she sleeps only five hours, yet she still feels full of energy. Her father and brother are the same. While most adults aged 26 to 64 need seven to nine hours of sleep, scientists are discovering why a small number of people seem to thrive on much less.",
+        "In 2019, Bernard learned she has a rare, inherited condition called familial natural short sleep (FNSS), discovered by researchers at the University of California, San Francisco. People with FNSS carry specific genetic mutations (rare changes in their DNA) and naturally sleep only four to six-and-a-half hours a night. Even more surprising, these mutations may actually protect them from the usual harm of short sleep. In mouse experiments, animals with a similar variant slept less and avoided memory problems—and were even less likely to develop a mouse form of Alzheimer's disease. In a 2014 study of human fraternal twins, the twin with a short-sleep mutation slept an hour less each night, made 40% fewer mistakes after staying awake for 38 hours, and still got nearly the same amount of deep sleep as his brother.",
+        "Drugmakers hope these discoveries could someday lead to medicines for sleep disorders or help soldiers get by on less rest. However, molecular biologist Ying-Hui Fu warns that scientists must first understand exactly how these genes protect the brain. Otherwise, a pill that cuts sleep could cause serious long-term side effects like Alzheimer's, Parkinson's, or cancer years later.",
+        "Rare mutations like FNSS are only part of the story. Overall, scientists estimate that 30% to 65% of the difference in how long people sleep comes from genetics. A recent study of nearly 650,000 adults found about 244 common genetic regions tied to sleep length. Each one changes sleep by only about a minute, though together they can add up to roughly 20 minutes. And unlike FNSS, common short-sleep genes are a mixed bag. One study of mothers with bipolar disorder found that women genetically inclined toward short sleep had half the risk of postpartum psychosis (a severe mental health crisis after giving birth). Yet in the general population, common short-sleep variants are linked to higher risks of insomnia, daytime tiredness, ADHD, depression symptoms, and type 2 diabetes.",
+        "There is also a big catch: people who think they do fine on little sleep are often wrong. In a study co-authored by sleep scientist Hans van Dongen, healthy adults limited to four or six hours in bed did steadily worse on thinking tests—yet after two weeks, they still rated themselves as only 'slightly' sleepy. As your brain slows down, you also lose the ability to notice it. In the future, genetic research may help tell who truly needs less sleep and who is just fooling themselves. For now, getting a scientific answer brought Bernard real relief: she used to wonder if she was simply bad at relaxing, and now she knows it is just how she is built."
+      ],
+      "expressions": [
+        {
+          "en": "get away with (something)",
+          "ko": "(별 탈 없이) ~을 해내다, ~하고도 무사하다"
+        },
+        {
+          "en": "wind up (~ing)",
+          "ko": "결국 ~하게 되다"
+        },
+        {
+          "en": "take some pressure off",
+          "ko": "부담을 덜어 주다, 마음을 놓이게 하다"
+        }
+      ],
+      "korean_summary": "대부분의 성인은 하루 7~9시간의 수면이 필요하지만, 일부 사람들은 4~6시간만 자고도 활기차게 생활한다. 연구에 따르면 '가족성 자연 단시간 수면(FNSS)' 같은 희귀 유전자 변이는 수면 시간을 줄이면서도 기억력 저하 같은 부작용으로부터 뇌를 보호할 수 있다. 다만 일반적인 단시간 수면 유전자 변이는 불면증이나 당뇨, 우울 증상 위험과도 연결되며, 잠이 부족해도 스스로는 괜찮다고 착각하는 경우가 많아 유전적 차이를 정확히 이해하는 연구가 계속되고 있다."
+    },
+    {
       "id": "debate-me-doesnt-work",
       "date": "2026-12-19",
       "title": "‘Debate me!’ doesn’t work. Here are better ways to disagree – and maybe change minds",
