@@ -5,6 +5,38 @@
   },
   "articles": [
     {
+      "id": "asml-high-na-euv-12-inch-photomasks",
+      "date": "2026-12-21",
+      "title": "Top chipmakers embrace ASML’s $400M machines, agree to crucial chipmaking change",
+      "url": "https://arstechnica.com/gadgets/2026/09/top-chipmakers-embrace-asmls-400m-machines-agree-to-crucial-chipmaking-change/",
+      "topics": [
+        "반도체·공정",
+        "AI·기술"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "What kind of machine costs up to $400 million—and can only be bought from one company in the world? It is a new chipmaking tool built by Dutch company ASML, and the world's top chipmakers are finally getting on board. Samsung Electronics and Taiwan's TSMC have announced plans to adopt ASML's latest machines over the next few years. Even bigger, they have joined Intel in agreeing to a major change in how chips are printed—a shift that could boost each machine's productivity by 40 percent.",
+        "These bus-size machines use EUV photolithography (extreme ultraviolet light used to imprint tiny circuit patterns onto silicon wafers, layer by layer). Compared to older deep ultraviolet tools, EUV uses a shorter wavelength of light to create even smaller features, helping make next-generation chips more powerful and efficient for AI data centers, smartphones, tablets, and laptops. To produce that light, lasers continually zap molten tin into plasma (superheated gas) at around 200,000°C, while special mirrors collect and direct the light onto the wafer. ASML's newest version, called high-NA EUV, uses bigger mirrors and an improved optical system (mirrors and light-focusing parts) to focus the light even more precisely.",
+        "Intel is already ahead: it began using high-NA EUV machines in July 2026 for high-volume manufacturing of its Panther Lake processors for mobile devices. Samsung plans to use them for memory chips by 2028, while TSMC aims to start in 2030 for advanced chips made for customers like AMD, Apple, Nvidia, and Qualcomm. At the same time, Samsung, TSMC, Intel, and ASML are working together to double the industry standard for photomasks (the stencils that hold the circuit patterns) from 6 inches to 12 inches. According to ASML chief technology officer Marco Pieters, that switch could raise high-NA EUV productivity by 40 percent. South Korea's SK Hynix is also considering joining the group and likewise aims to start making memory chips with high-NA EUV in 2028.",
+        "Faster chip production has become urgent as tech companies rush to build new AI data centers. That rush has already contributed to a global shortage of memory chips, driving up prices for smartphones, laptops, and gaming machines. Meanwhile, ASML's tools sit at the center of the tech competition between the United States and China. Under Dutch export restrictions and US political pressure, ASML can still sell older deep-ultraviolet machines to Chinese companies like SMIC, but it is blocked from exporting most of its advanced tools to China. Even as China tries to build its own version, an executive at Germany's Zeiss Group—the exclusive supplier of ASML's mirrors and optical systems—recently predicted it would take China 15 years to develop EUV lithography machines."
+      ],
+      "expressions": [
+        {
+          "en": "embrace (something)",
+          "ko": "(새로운 기술·변화를) 적극적으로 받아들이다, 도입하다"
+        },
+        {
+          "en": "business imperative",
+          "ko": "반드시 해결해야 하는 경영 과제, 필수 조건"
+        },
+        {
+          "en": "face an uphill battle",
+          "ko": "힘겨운 싸움을 벌이다, 쉽지 않은 도전에 직면하다"
+        }
+      ],
+      "korean_summary": "삼성전자와 TSMC가 네덜란드 ASML의 대당 최대 4억 달러짜리 차세대 High-NA EUV 노광 장비를 향후 수년 내 도입하겠다고 밝히고, 인텔과 함께 포토마스크 크기를 기존 6인치에서 12인치로 키우는 공정 표준 변경에도 합의했다. ASML은 이 변화로 장비 생산성이 40%까지 높아질 수 있다고 보며, SK하이닉스 역시 합류를 검토 중이다. AI 데이터센터 경쟁으로 메모리 공급 부족과 전자제품 가격 상승이 이어지는 가운데, 미·중 기술 패권 경쟁 속에서 중국이 자체 EUV 기술을 확보하기까지는 15년이 걸릴 것이라는 전망도 나온다."
+    },
+    {
       "id": "bbc-four-hours-sleep",
       "date": "2026-12-20",
       "title": "The people who only need four hours' sleep",
