@@ -5,6 +5,37 @@
   },
   "articles": [
     {
+      "id": "bbc-quiet-climate-nature-wins-2026",
+      "date": "2026-12-22",
+      "title": "10 quiet climate and nature wins in 2026 you might have missed",
+      "url": "https://www.bbc.com/future/article/20261218-10-quiet-climate-and-nature-wins-in-2026",
+      "topics": [
+        "자연·환경"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "Did you know that solar power just beat nuclear power worldwide? In 2026, climate news often felt bleak, yet many quiet breakthroughs slipped under the radar. Solar energy is expected to supply 10% of all global electricity this year—up from just 0.01% in 2000—and wind power likely passed nuclear too. Electric vehicles (EVs) also hit a tipping point (a moment when a big change becomes unstoppable). In China, the world's largest car market, electric and plug-in hybrid cars reached 61% of new car sales from January to November, while Norway registered almost entirely electric new cars using taxes instead of a legal ban. Nepal saw an even faster jump, from 11% EV sales in 2021 to 78% in the first 11 months of 2026, though sales remained low in the US and Japan. Together, clean energy and EVs now offset about two-thirds of the extra emissions that rising energy demand would otherwise cause. In another landmark, coal generated less than half of China's electricity in the first half of 2026 for the first time ever, and cities like Amsterdam, Helsinki, and Copenhagen began restricting fossil fuel ads.",
+        "Good news reached forests and oceans as well. In the year to July 2026, deforestation (the clearing of forests) in the Brazilian Amazon plunged by 42%—its biggest drop since records began in 1988—and fell 24% in Brazil's Cerrado savanna. President Luiz Inácio Lula da Silva also won a fourth term in October, keeping his pledge to end Amazon deforestation by 2030 on track. Meanwhile, out on the open ocean, a landmark global agreement called the High Seas Treaty finally took effect in January 2026 after 20 years of work. Ratified by 60 countries, it allows protected zones to be created in international waters to fight pollution, overfishing, and climate damage. Overall, 10% of the world's oceans are now officially protected, up from 8.6% in 2024, moving closer to the goal of 30% by 2030.",
+        "Nature is also proving how fast it can bounce back when people help—or simply step back. In Namibia, community-run wildlife areas where herders share unfenced land with wild animals helped triple the elephant population in just 20 years. In Nepal, wild tigers more than tripled from 120 in 2010 to over 400 today, while global tiger numbers rose by more than 70% between 2010 and 2025. Simply leaving wildlife alone worked wonders too. After hunting bans in the 1970s, sei whales grew from roughly 15,000 mature animals to possibly 45,000 today. Strict fishing limits pulled both Atlantic and Pacific bluefin tuna back from the threat of extinction, and monarch butterfly populations in Mexico's winter forests rose 64% over the previous year. As WWF International leader Kirsten Schuijt points out, overall biodiversity is still falling, yet half of the wildlife populations tracked in its index are now stable or growing.",
+        "Finally, 2026 brought big wins for connecting land, honoring Indigenous stewardship (care and management of land by native peoples), and cleaning city air. New wildlife corridors linked major habitats in Brazil, Bolivia, and Belize. In Colorado, a huge wildlife overpass over Highway I-25 cut animal-vehicle crashes by 91%, and in December, the world's largest wildlife crossing—the Wallis Annenberg Wildlife Crossing—opened in California's Santa Monica Mountains to help pumas roam safely. In the US state of Maine, the Penobscot Nation regained over 11,000 acres of ancestral land for the first time in more than 200 years, while an Australian court recognized Indigenous rights over 420,000 acres in Queensland—a proven plus for nature. Even city residents saw rapid health gains: after London created its Ultra Low Emission Zone (an area where higher-polluting cars pay a daily fee), studies in 2026 showed that children's lungs grew faster and deaths linked to toxic air fell 40% over five years. Climate problems remain serious, but these ten quiet wins show that smart rules, clean technology, and local care can deliver real results."
+      ],
+      "expressions": [
+        {
+          "en": "slip under the radar",
+          "ko": "눈에 띄지 않고 지나가다, 주목받지 못하다"
+        },
+        {
+          "en": "tipping point",
+          "ko": "전환점, 임계점 (변화가 본격적으로 가속되는 시점)"
+        },
+        {
+          "en": "grounds for hope",
+          "ko": "희망을 가질 만한 근거, 기대할 이유"
+        }
+      ],
+      "korean_summary": "2026년에도 기후 위기 소식이 이어졌지만, 주목받지 못한 채 이뤄진 의미 있는 환경 성과도 많았다. 태양광이 전 세계 전력 비중 10%에 도달하며 원자력을 넘어섰고, 중국·노르웨이·네팔 등에서 전기차 보급이 크게 늘었으며, 브라질 아마존 삼림 벌채는 42% 급감했다. 공해(公海) 보호 조약 발효, 네팔 야생 호랑이와 멕시코 제왕나비 개체 수 회복, 캘리포니아 세계 최대 야생동물 생태통로 개통, 런던 초저배출구역 도입 후 어린이 폐 기능 개선과 대기오염 사망 40% 감소까지, 정책과 기술, 지역사회의 노력이 실제로 변화를 만들고 있음을 보여 준다."
+    },
+    {
       "id": "asml-high-na-euv-12-inch-photomasks",
       "date": "2026-12-21",
       "title": "Top chipmakers embrace ASML’s $400M machines, agree to crucial chipmaking change",
