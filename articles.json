@@ -5,6 +5,39 @@
   },
   "articles": [
     {
+      "id": "language-changes-how-you-act-and-feel",
+      "date": "2026-12-23",
+      "title": "Speaking a different language can change how you act and feel",
+      "url": "https://psyche.co/ideas/speaking-a-different-language-can-change-how-you-act-and-feel",
+      "topics": [
+        "영어 공부",
+        "심리"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "Have you ever felt like a slightly different person when you speak English instead of your native language? You are not alone. In a survey of more than 1,000 multilingual people (people who speak more than one language), 65 percent said they feel like a different person when they switch languages. The author of this essay, Antonella Gismundi, is an Italian living in Taiwan who speaks Italian, English, and Chinese. She notices a clear shift every time she changes languages: she feels straightforward and outgoing in English, but polite, corporate, and distant in Chinese.",
+        "Sometimes, speaking another language feels frustrating because you cannot express your full self. The author says that even after more than ten years in Taiwan, Chinese still feels limiting when she wants to share deep feelings or subtle ideas. However, that emotional distance can also make you braver. Because a second language carries less social pressure, it can free you from habits and fears tied to your first language. In English, the author felt bold enough to step on stage and even get a theater role during university—something that would have filled her with anxiety in Italian. Many bilinguals also notice it feels easier to say 'I love you' or swear in a foreign language.",
+        "Psychology studies back this up. In a 2006 study, Spanish-English bilinguals in the U.S. and Mexico took personality tests in both languages and scored higher in extraversion (being outgoing), agreeableness (being warm and cooperative), and conscientiousness (being careful and organized) when answering in English. In a newer study with Swedish-English bilinguals preparing for an imaginary job interview, people scored higher on extraversion in English, while another experiment showed they rated themselves as more agreeable and conscientious in Swedish. Other people notice the shift too: in a Hong Kong study, Cantonese-English bilinguals speaking with ethnically Chinese interviewers were rated as more outgoing, confident, and open when they spoke English instead of Cantonese. The author herself once thought a friend was cold after only speaking with them in English—until she saw how warm and lively they were in their native Chinese.",
+        "Why does this happen? Social psychologists call it 'cultural frame switching' (changing your behavior to match the social rules of a culture). Each language acts like a signal that brings out different parts of your personality—such as loyalty and hard work in a Taiwanese workplace, or initiative and confidence in the U.S. People who live abroad or interact closely with locals often build 'pragmatic competence' (knowing not just grammar and words, but what is socially right to say and when). Still, not every learner wants to copy every local habit. Some choose 'pragmatic resistance' (deliberately not following a local speaking norm to stay true to yourself). For example, the author refuses to use a higher-pitched voice or cute sentence endings expected of some women in Taiwan, even though people sometimes tell her she sounds like a man in Chinese.",
+        "In the end, the author sees these language 'masks' not as a weakness, but as a tool for growth. When she wrote her university dissertation (a long research paper) in Chinese, not being perfectly fluent actually freed her from the perfectionism that usually stressed her out. Instead of worrying about what is 'missing' when you speak another language, she suggests treating each language as a new lens—one that can help you discover surprising sides of who you are and who you can become."
+      ],
+      "expressions": [
+        {
+          "en": "break free from",
+          "ko": "~에서 벗어나다, ~의 틀을 깨다"
+        },
+        {
+          "en": "tone down",
+          "ko": "(강도나 표현을) 낮추다, 부드럽게 줄이다"
+        },
+        {
+          "en": "try on",
+          "ko": "(옷을) 입어 보다, (새로운 역할이나 모습을) 시험 삼아 해 보다"
+        }
+      ],
+      "korean_summary": "다국어 사용자 1,000명 이상을 대상으로 한 설문에서 65%가 다른 언어를 쓸 때 '다른 사람이 된 느낌'을 받는다고 답했다. 이탈리아어·영어·중국어를 쓰는 글쓴이는 중국어에서는 표현의 한계와 답답함을 느끼지만, 영어에서는 오히려 모국어의 사회적 부담에서 벗어나 더 대담하고 외향적인 모습을 발견했다고 말한다. 실제로 스페인어·영어, 스웨덴어·영어, 광둥어·영어 이중언어 사용자를 대상으로 한 여러 심리학 연구에서도 사용하는 언어에 따라 외향성, 친화성, 적극성 등이 달라지고 타인이 느끼는 인상까지 바뀐다는 결과가 나왔다. 심리학에서는 이를 언어와 문화적 신호에 맞춰 행동이 달라지는 '문화적 프레임 전환(cultural frame switching)'으로 설명하며, 원어민의 사회적 말투를 일부러 따르지 않는 '화용적 저항(pragmatic resistance)'도 자연스러운 현상으로 본다. 글쓴이는 외국어를 쓸 때의 서투름이나 '다른 가면'을 결점으로만 보지 말고, 완벽주의에서 벗어나 새로운 자아를 발견하는 성장의 기회로 삼아 보자고 제안한다."
+    },
+    {
       "id": "bbc-quiet-climate-nature-wins-2026",
       "date": "2026-12-22",
       "title": "10 quiet climate and nature wins in 2026 you might have missed",
