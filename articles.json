@@ -5,6 +5,38 @@
   },
   "articles": [
     {
+      "id": "paying-for-things-really-does-hurt",
+      "date": "2026-12-24",
+      "title": "Paying For Things Really Does Hurt",
+      "url": "https://knowledge.insead.edu/marketing/paying-things-really-does-hurt",
+      "topics": [
+        "경제"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "Have you ever noticed that handing over cash hurts more than tapping a credit card? Behavioral economists (researchers who study how psychology shapes money choices) have long called this the \"pain of paying,\" but scientists were not sure if it was real pain or just a figure of speech. In a new study published in the Journal of Economic Behavior & Organization, four researchers used brain scans and a clever pill experiment to find out. Their result is surprising: spending money really does activate the brain's emotional pain system—the same system linked to loss or social rejection—and that pain directly shapes how much we are willing to spend.",
+        "First, the team ran a brain-scanning study with 19 people inside an fMRI machine (a scanner that tracks brain activity). Participants could buy snacks either by paying cash ($0.50, $1, or $1.50) or by accepting a mild electric shock that felt equally unpleasant to them. In both cases, pain-related brain areas—including the anterior insula, a region linked to emotional distress—reacted more strongly as the cost rose. However, there was a clear difference: electric shocks triggered both physical and emotional pain circuits, while paying cash triggered only the emotional ones.",
+        "Because brain scans alone cannot prove cause and effect, the researchers ran a second experiment with 216 people in Germany. Everyone took the exact same placebo pill (a fake pill with no real medicine), but each person was told a different story about what it did—such as increasing or reducing emotional pain, increasing or reducing physical pain, or simply being a dietary supplement. Afterward, they bid their own money for a €30 Amazon gift card. People who thought their pill increased emotional pain offered about €18 on average, while those who thought it reduced emotional pain offered only about €12. (The physical-pain groups showed no difference.) Why? Because of \"misattribution\" (blaming a feeling on the wrong cause): if you expect a pill to cause emotional discomfort, you blame the pill instead of the price, so paying feels less painful and you spend more.",
+        "This discovery helps explain two puzzling everyday habits. First, why does \"retail therapy\" (shopping when you feel sad) often lead people to spend more? If you already feel down, your brain may blame the discomfort of paying on your sad mood rather than on the purchase, making it easier to open your wallet. Second, earlier studies found that people who feel the pain of paying most sharply are more likely to behave dishonestly to avoid paying. Seeing that the pain is real makes it easier to understand why some people go so far to escape it.",
+        "Finally, the researchers show why modern payment methods matter so much. Paying with cash feels tangible (real and physical), so it stings more, while tapping a card or clicking \"buy\" hides the emotional cost and encourages overspending. For policymakers, teaching financial facts alone may not be enough; adding healthy \"friction\" (small steps that make spending feel more real) could curb overspending more effectively. For businesses, prepayment—such as paying for a holiday or a nice meal in advance—can make the experience better by separating the pain of paying from the joy of enjoying it. Still, making payment completely painless can backfire if customers later regret overspending and lose trust."
+      ],
+      "expressions": [
+        {
+          "en": "pay upfront",
+          "ko": "미리 지불하다, 선불로 내다"
+        },
+        {
+          "en": "explain away",
+          "ko": "(불편한 감정·사실을) 다른 이유로 돌려 대수롭지 않게 넘기다"
+        },
+        {
+          "en": "go to troubling lengths",
+          "ko": "걱정스러울 정도로 무리한 일까지 하다"
+        }
+      ],
+      "korean_summary": "돈을 낼 때 느끼는 '지불의 고통'이 단순한 비유가 아니라 실제로 뇌의 감정적 고통 회로를 자극한다는 연구 결과예요. 뇌 영상 실험과 위약(플라시보) 실험을 통해, 결제할 때 생기는 감정적 불편함이 우리가 얼마를 쓸지 직접 좌우하며, 카드·간편결제처럼 돈이 덜 실감 날수록 과소비하기 쉽다는 점을 보여 줘요."
+    },
+    {
       "id": "language-changes-how-you-act-and-feel",
       "date": "2026-12-23",
       "title": "Speaking a different language can change how you act and feel",
