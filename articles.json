@@ -5,6 +5,38 @@
   },
   "articles": [
     {
+      "id": "verge-riding-tesla-cybercab",
+      "date": "2026-12-25",
+      "title": "I spent an hour riding inside Tesla’s steering-wheel-free Cybercab",
+      "url": "https://www.theverge.com/transportation/992014/tesla-cybercab-hands-on-test-robotaxi-austin",
+      "topics": [
+        "테슬라·자율주행",
+        "AI·기술"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "What does it feel like to sit in the driver's seat of a car with no steering wheel, no pedals, and no mirrors? A reporter from The Verge spent about an hour riding inside Tesla's new gold, two-seat Cybercab in Austin, Texas, where Tesla is now offering paid driverless rides across a 288-square-mile geofenced area (a set zone on the map where the car is allowed to drive). Overall, the ride felt both exciting and a little stressful—a real look at the future, but one that is not quite finished yet.",
+        "Getting a ride took patience. The app warned of a wait over an hour for a short $15 trip, though the real wait times across three rides were about 45, 40, and 25 minutes, with fares between $15 and $21—similar to a regular Uber. Once the car arrived, the reporter tapped the app to open its upward-swinging butterfly doors (some other riders have reported the doors opening too fast and hitting them, though that did not happen here). Inside, there are just two seats, lots of extra legroom where the steering wheel would normally be, and a huge center screen. The screen shows a live 3D view of nearby cars and people, and also works as an entertainment hub with Spotify, Netflix, YouTube, and video games—you can even plug in a PlayStation controller and play games while crossing a busy intersection.",
+        "When the Cybercab was driving smoothly, it actually felt more comfortable than a Waymo robotaxi the reporter took home for comparison, with better legroom, a zippy ride, and an easier app. Still, the software sometimes acted nervously—like a cautious new driver—braking suddenly or briefly drifting into the wrong lane at an underpass before fixing itself. The windshield wipers also kept turning on during a sunny, 95-degree day. And because the car has no mirrors at all, sitting on the driver's side felt strange, like losing your peripheral vision (what you can see out of the sides of your eyes). Outside, people stared and pointed; one driver in the next lane even rolled down his window, saw no steering wheel or pedals, and yelled, \"Damn, bro!\"",
+        "The biggest everyday annoyance was where the Cybercab chose to stop. Several riders shared videos of it stopping in the middle of busy roads instead of pulling over, and the reporter felt embarrassed getting out while the car partially blocked a narrow road outside a popular Austin swimming hole as annoyed drivers piled up behind it. On top of that, U.S. safety regulators (NHTSA) quickly opened a review into how Tesla decided the car meets federal safety rules without seeking a formal exemption (official permission to skip standard rules like having pedals and mirrors), unlike rival Zoox. Elon Musk wants to expand Cybercab nationwide, and test cars have already been spotted in Orlando and Miami—but any serious mistake in Austin could slow Tesla down while rivals catch up."
+      ],
+      "expressions": [
+        {
+          "en": "equal parts A and B",
+          "ko": "A와 B가 반반씩 섞인, 동시에 A이기도 하고 B이기도 한"
+        },
+        {
+          "en": "second-guess",
+          "ko": "(자신의 결정을) 뒤늦게 의심하다, 망설이다"
+        },
+        {
+          "en": "have a leg up",
+          "ko": "한 수 앞서다, 우위에 있다"
+        }
+      ],
+      "korean_summary": "미국 텍사스 오스틴에서 유료 운행을 시작한 테슬라의 운전대·페달·사이드미러 없는 2인승 자율주행차 '사이버캡(Cybercab)'을 기자가 약 1시간 동안 직접 타 본 체험기입니다. 넓은 다리 공간과 대형 화면의 엔터테인먼트 기능, 부드러운 승차감은 웨이모보다도 쾌적했지만, 40분 안팎의 긴 대기 시간, 맑은 날 켜지는 와이퍼, 도로 한가운데 멈추는 어색한 하차 지점, 그리고 미 도로교통안전국(NHTSA)의 안전 기준 조사 등 아직 풀어야 할 과제도 뚜렷하게 드러났습니다."
+    },
+    {
       "id": "paying-for-things-really-does-hurt",
       "date": "2026-12-24",
       "title": "Paying For Things Really Does Hurt",
