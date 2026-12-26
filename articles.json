@@ -5,6 +5,39 @@
   },
   "articles": [
     {
+      "id": "stone-age-invisible-technologies-rope-thread",
+      "date": "2026-12-26",
+      "title": "Archaeologists Are Reconstructing the ‘Invisible’ Technologies of the Stone Age, From Rope to Thread and Twine",
+      "url": "https://www.smithsonianmag.com/science-nature/archaeologists-are-reconstructing-the-invisible-technologies-of-the-stone-age-from-rope-to-thread-and-twine-180989534/",
+      "topics": [
+        "역사",
+        "과학"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "Why do we call prehistoric times the \"Stone Age\"? Not because early humans only used stone, but because stone is what lasted. In 2015, archaeologists in Germany's Hohle Fels cave found a strange 8-inch ivory rod carved from a mammoth tusk more than 35,000 years ago, with four small holes in it. At first, researchers thought it was a symbol of power. Then archaeologist Nicholas Conard noticed tiny spiral grooves inside each hole. When his team threaded plant fibers through a copy of the rod, the grooves twisted the strands into 16 feet of thick, strong rope in just ten minutes. The people in that cave must have made lots of rope—yet none of the rope survived, only the ivory tool.",
+        "This discovery points to a huge blind spot in archaeology. Because stone and bone survive while plant fibers, leather, and wood rot away, scientists say we are missing more than 90 percent of what happened in a prehistoric day. Even so, rare clues show that \"soft technologies\" like string and rope are far older than most people realize. The oldest surviving piece of human-made fiber is a tiny 6-millimeter bit of three-ply string made by Neanderthals about 50,000 years ago in France, and experts believe the skill goes back more than 500,000 years.",
+        "String and rope changed almost everything for early humans because they connected other tools together. Markings on 250,000-year-old stone tools from France and the Netherlands suggest people used cord for \"hafting\" (tying a sharp stone onto a wooden handle or shaft), turning simple rocks into spears, arrows, and axes with much more power. Soft materials also likely helped early humans carry heavy stones over long distances, sew animal hides (the oldest stitched elk hide, found in Oregon, is 12,000 years old), set traps and nets that caught animals while hunters did other work, and even climb rope ladders to reach beehives, as shown in 7,500-year-old rock art in Spain.",
+        "Making all that cordage (rope, string, and twine) also shaped the rhythm of daily life and the seasons. Among the Wola people of Papua New Guinea today, 95 percent of the things they make use string or fiber, and making enough string for one bag takes 65 to 80 hours of twisting plus 14 hours of gathering plants. Likewise, Neanderthals in France made string from inner pine bark that can only be harvested in spring and early summer and must soak in water for two weeks. Unlike chipping a quick stone blade, rope-making required seasonal planning, teamwork, and staying in one place long enough to build up a supply.",
+        "Fiber was not the only \"invisible\" technology. In Schöningen, Germany, wet, oxygen-free mud preserved 300,000-year-old wooden spears shaped to be aerodynamic (built to fly smoothly through the air), showing skill that stone tools alone would never reveal. Together, these rare finds prove that early humans lived in a much richer technological world combining stone, plants, and animals. As Conard sums it up, \"It's only called the Stone Age because all we find is stone, not because there was only stone.\""
+      ],
+      "expressions": [
+        {
+          "en": "at first glance",
+          "ko": "첫눈에 보기에는, 얼핏 보면"
+        },
+        {
+          "en": "withstand the ravages of time",
+          "ko": "세월의 풍파를 견뎌 내다"
+        },
+        {
+          "en": "get a foothold",
+          "ko": "발판을 마련하다, 자리를 잡다"
+        }
+      ],
+      "korean_summary": "우리가 선사 시대를 '석기 시대'라고 부르는 이유는 돌만 써서가 아니라 돌만 썩지 않고 남았기 때문이에요. 3만 5천 년 전 밧줄 제작 도구, 5만 년 전 네안데르탈인의 실, 30만 년 전 나무 창 같은 희귀한 단서들을 통해, 고고학자들은 썩어 사라진 밧줄·실·나무 같은 '보이지 않는 기술'이 초기 인류의 사냥과 이동, 계절별 일상을 어떻게 바꿨는지 복원하고 있어요."
+    },
+    {
       "id": "verge-riding-tesla-cybercab",
       "date": "2026-12-25",
       "title": "I spent an hour riding inside Tesla’s steering-wheel-free Cybercab",
