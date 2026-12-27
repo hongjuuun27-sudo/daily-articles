@@ -5,6 +5,42 @@
   },
   "articles": [
     {
+      "id": "aeon-in-praise-of-the-dilettante",
+      "date": "2026-12-27",
+      "title": "In praise of the dilettante",
+      "url": "https://aeon.co/essays/why-the-dilettante-is-the-anti-hero-of-our-over-optimised-age",
+      "topics": [
+        "철학",
+        "자기계발·동기부여"
+      ],
+      "difficulty": "도전",
+      "easy_summary": [
+        "Is it bad to love many things but never become an expert in one? Most dictionaries seem to think so. They describe a \"dilettante\" (a person with many interests but not deep knowledge) as shallow and not serious. Philosopher Jay Miller disagrees. He argues that the dilettante may be exactly the \"anti-hero\" (an unusual, imperfect kind of hero) that our over-specialized, over-optimized world needs.",
+        "We hear the same message everywhere: find your passion, pick one thing, and stick with it. Graduation speeches and self-help books repeat it. In this story, the specialist is the hero, and the dilettante is a warning: the person who never committed and never got good enough at anything. Miller asks a simple question: what if this story is backwards?",
+        "First, he explains what a dilettante really is. A dilettante is an amateur (not a professional) in many areas, often connected to art and beauty. But a dilettante is not a \"dabbler\" who only touches the surface. A dilettante can go deep into an interest. The difference is that they do not build their whole identity around one thing. They do it for joy, not for money, a job, or certificates.",
+        "The word used to be positive. It comes from Italian and once meant someone who does art for \"delight\" (great pleasure). The negative meaning is newer. In 1929, the critic Theodor Adorno said the dilettante is \"unable to establish any standards.\" Miller calls this the \"deficiency\" view, which sees the dilettante as lacking skill and focus. He wants us to see dilettantism as \"abundance\" (having a lot) instead.",
+        "He looks at a 1799 essay by the German writers Goethe and Schiller. They had mixed feelings. They worried that dilettantes \"jump over the steps\": they want results without hard practice. Miller partly agrees. Real progress comes from practice, and nobody wants to live in a house built by a dilettante architect. But he says the dilettante is not failing at the activity. They simply have a different goal: fun and exploration, not achievement. As he puts it, \"For the dilettante, every night is karaoke night.\"",
+        "The key idea is freedom. Inside one activity, a dilettante can connect experts and ordinary people. Miller's example: he joined a Tuesday night cycling group in Asheville, North Carolina, with a \"no drop\" rule. Nobody is left behind, and the group waits for the slowest riders. Welcoming beginners, he says, is a more honest way to love a sport. There is also freedom between activities. Painting, beekeeping, language learning, sourdough baking: the dilettante visits them like a traveler, without becoming a permanent \"citizen\" of any one.",
+        "Critics call this a lack of commitment. Miller thinks that criticism comes from a work ethic that says every interest must pay you back with authority or credibility. That is where \"pick a lane\" and \"stay in your lane\" come from. He says this kind of gatekeeping (keeping newcomers out), in record stores, cocktail bars, or philosophy classes, goes against real love for the thing itself. He pictures the dilettante as a mix of two thinkers: Kierkegaard's aesthete, who changes interests to escape boredom, like farmers who rotate crops, and Nietzsche's \"free spirit,\" a curious, restless wanderer. In the film Adaptation, a man who deeply loved tropical fish one day simply decides the passion has run its course, and moves on.",
+        "Miller is honest that this life is not easy. Dilettantes get little recognition. Even a famous wide-ranging thinker like Susan Sontag was praised but also criticized for \"lacking rigour.\" A dilettante will always be a bit of a tourist in any group. It is not for everyone. If you feel called to one passion, he says, stay the course! But if you feel FOMO for all the variety the world offers, the dilettante's path can be a real \"quality-of-life upgrade.\" Not every field has to grow just one crop. Some gardens need crop rotation, and a life can be meaningful through abundance rather than awards."
+      ],
+      "expressions": [
+        {
+          "en": "stick with it",
+          "ko": "포기하지 않고 꾸준히 계속하다"
+        },
+        {
+          "en": "stay in your lane",
+          "ko": "네 분야나 신경 써라 (남의 분야에 끼어들지 마라)"
+        },
+        {
+          "en": "run its course",
+          "ko": "(열정·유행 등이) 자연스럽게 끝나다, 할 만큼 하다"
+        }
+      ],
+      "korean_summary": "철학자 제이 밀러는 '딜레탕트'(여러 분야를 즐기지만 한 분야의 전문가는 아닌 사람)를 변호한다. 원래 이 말은 '즐거움'을 위해 예술을 하는 사람을 뜻했지만, 지금은 '얕고 진지하지 않다'는 부정적인 뜻이 됐다. 밀러는 딜레탕트가 한 분야에 깊이 들어갈 수도 있으며, 다만 자신의 정체성을 하나에 묶지 않을 뿐이라고 말한다. 딜레탕트는 전문가와 일반인을 잇고, 여러 분야를 여행자처럼 자유롭게 오간다. '한 우물만 파라'는 압박은 모든 관심이 보상을 줘야 한다는 생각에서 나온다. 인정받기 어려운 길이지만, 세상의 다양함을 즐기고 싶은 사람에게는 삶을 풍요롭게 하는 길이라는 것이 결론이다."
+    },
+    {
       "id": "stone-age-invisible-technologies-rope-thread",
       "date": "2026-12-26",
       "title": "Archaeologists Are Reconstructing the ‘Invisible’ Technologies of the Stone Age, From Rope to Thread and Twine",
