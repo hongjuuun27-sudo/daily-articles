@@ -5,6 +5,39 @@
   },
   "articles": [
     {
+      "id": "bbc-how-to-beat-jet-lag",
+      "date": "2026-12-28",
+      "title": "Sunshine to meal times: How to beat jet lag",
+      "url": "https://www.bbc.co.uk/news/articles/cvgj846q2veo",
+      "topics": [
+        "여행",
+        "건강"
+      ],
+      "difficulty": "쉬움",
+      "easy_summary": [
+        "Why do you want to sleep at 3 p.m. but lie wide awake at 3 a.m. after a long flight? The BBC calls jet lag \"the world's most annoying holiday souvenir.\" This short article explains where it comes from and what you can do about it.",
+        "Jet lag happens when the local time changes suddenly, but your body clock (your body's inner 24-hour timer) is still on home time. Almost every cell in your body has its own 24-hour clock. A \"master clock\" in the brain keeps them all together. This master clock is set mostly by sunlight and darkness. When you fly far east or west, the light pattern changes all at once, and the master clock needs several days to catch up. So for a while, your body feels like it is still in the place you flew from.",
+        "That mismatch (two things not fitting together) can cause bad sleep, sleepiness during the day, weak focus, a bad mood, and stomach problems. The direction also matters. Flying east is often harder. Why? Most people find it easier to move their clock later than earlier, partly because the average human inner cycle is a little longer than 24 hours.",
+        "The bad news: there is no cure. The good news: you can make it milder, because light, food, and exercise all help set your clock. Morning light moves your clock earlier, and evening light keeps you awake later, so go outside at the right time. Indoor light is much weaker than daylight, even on a cloudy day. Walking during the day also helps your body accept the new time zone.",
+        "Eat during the day and stop eating several hours before bed, because late meals can delay melatonin (the hormone that makes you sleepy). Be careful with melatonin pills: in the UK they need a prescription, and the real dose in supplements can be very different from the label. Finally, go to bed at the time you want, keep the lights low before bed, make your room dark and cool, and follow your usual bedtime routine."
+      ],
+      "expressions": [
+        {
+          "en": "play catch up",
+          "ko": "뒤처진 것을 따라잡으려고 애쓰다"
+        },
+        {
+          "en": "sleep like a log",
+          "ko": "세상모르고 푹 자다"
+        },
+        {
+          "en": "swear by something",
+          "ko": "~의 효과를 굳게 믿다, 강력 추천하다"
+        }
+      ],
+      "korean_summary": "시차증은 현지 시간은 갑자기 바뀌었는데 몸속 시계(뇌의 마스터 시계)가 아직 집 시간에 맞춰져 있어서 생겨요. 마스터 시계는 주로 햇빛과 어둠으로 맞춰지기 때문에 며칠이 걸리고, 동쪽으로 갈 때가 보통 더 힘들어요. 치료법은 없지만, 알맞은 시간에 햇빛 쬐기(아침 빛은 시계를 앞당기고 저녁 빛은 늦춰요), 낮에 걷기, 낮에 먹고 자기 전 몇 시간은 먹지 않기, 평소 수면 습관 지키기로 줄일 수 있어요. 멜라토닌 보충제는 표시된 양과 실제 양이 크게 다를 수 있어 조심하라고 해요."
+    },
+    {
       "id": "aeon-in-praise-of-the-dilettante",
       "date": "2026-12-27",
       "title": "In praise of the dilettante",
