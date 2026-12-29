@@ -5,6 +5,41 @@
   },
   "articles": [
     {
+      "id": "aeon-neanderthal-mirror",
+      "date": "2026-12-30",
+      "title": "The hominin in the mirror: What the science and fiction of Neanderthals says about us",
+      "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+      "topics": [
+        "역사",
+        "문화·예술"
+      ],
+      "difficulty": "도전",
+      "easy_summary": [
+        "Here is a strange idea: people \"invented\" Neanderthals in stories before scientists ever found their bones. This essay by Peter Sahlins, a history professor at UC Berkeley, says that for 150 years our picture of Neanderthals has been less about them and more about us. They work like a mirror (a thing that shows your own face back to you).",
+        "The story starts in the Middle Ages with the \"Wild Man\", a made-up creature in poems and art. He was ugly and hairy, carried a club, lived in caves, and had no language or culture. Later, European explorers used the same \"wild man\" picture for Indigenous peoples in the Americas, and early scientists saw similar traits in apes. When workers found the first Neanderthal skull in a German cave in 1856, people already had this image ready in their heads.",
+        "In the late 1800s and early 1900s, science took on a racist, empire-style way of thinking. A famous French study of the \"Old Man of La Chapelle\" skeleton (1908) and a widely copied drawing (1909) showed Neanderthals as bent, shuffling, ape-like brutes. Museums and writers told the story of a \"superior\" people (early modern humans) conquering an \"inferior\" one, just like European empires conquering other lands. H. G. Wells's story \"The Grisly Folk\" (1921) turned this into a popular tale.",
+        "Then the picture slowly changed. New fossils showed Neanderthals walked upright like us. In Iraq in the 1950s and '60s, researchers found Neanderthals who had lived with serious disabilities, which suggests others cared for them, and one scientist argued they buried their dead with flowers. Novels followed. William Golding's The Inheritors (1955) made Neanderthals the gentle victims, but Golding admitted he did no research. Jean Auel's bestseller The Clan of the Cave Bear (1980) used lots of research but still kept old prejudices (unfair ideas). A Finnish scientist, Björn Kurtén, wrote a novel where the two groups meet through desire, not war — an idea later supported by DNA research.",
+        "But the image kept swinging back and forth. In the 1980s, the \"out of Africa\" theory said modern humans came from Africa and replaced Neanderthals, and early DNA studies found no Neanderthal genes in us. Many experts again said Neanderthals lacked language and creativity. One anthropologist joked in 2004 that, by most accounts, Neanderthals \"would have had considerable difficulty chewing gum and walking at the same time.\" Around 2000 the mood flipped again: novels showed them as wiser than us, and TV ads in the US even made a joke of a caveman treated unfairly.",
+        "In 2010, Svante Pääbo's team published the Neanderthal genome (all of their DNA). It showed that people outside Africa carry about 2 percent Neanderthal DNA, so they were our relatives, not just a failed branch. Pääbo won a Nobel Prize in 2022. Surprisingly, the author says this did not really fix their reputation. Ancestry test companies listed harmless \"Neanderthal\" traits like blushing easily or sneezing after dark chocolate, while people online used Neanderthal DNA as a joke, a proud badge, or an insult.",
+        "His conclusion: a \"Sapiens Superiority Complex\" (the belief that our species is special and better) has survived every new discovery. Neanderthals cannot speak for themselves, and the evidence they left is very thin. So most stories about them — in labs and in novels — are really about us. The mirror does not show who they were; it shows who we needed them to be."
+      ],
+      "expressions": [
+        {
+          "en": "good to think with",
+          "ko": "생각을 정리하거나 무언가를 설명하는 데 도움이 되는 (도구·대상)"
+        },
+        {
+          "en": "a lesser Other",
+          "ko": "우리보다 못하다고 여겨지는 '타자'(남)"
+        },
+        {
+          "en": "flip the script",
+          "ko": "기존 이야기·구도를 뒤집다"
+        }
+      ],
+      "korean_summary": "역사학자 피터 살린스는 네안데르탈인이 화석이 발견되기 전부터 중세의 '야만인(Wild Man)' 이야기 속에 이미 있었다고 말한다. 1856년 첫 화석 이후 150년 동안, 네안데르탈인은 제국주의·인종주의 시대엔 '열등한 짐승'으로, 이후엔 '우리보다 착한 존재'로, 다시 '정복당한 열등 종'으로 계속 이미지가 바뀌었다. 2010년 게놈 해독으로 비아프리카인에게 약 2%의 네안데르탈 DNA가 있다는 게 밝혀졌지만 편견은 사라지지 않았다. 결론: 네안데르탈인에 대한 이야기는 사실 그들이 아니라 '우리가 그들이 어떤 존재이길 원했는지'를 보여 주는 거울이다."
+    },
+    {
       "id": "bbc-how-to-beat-jet-lag",
       "date": "2026-12-28",
       "title": "Sunshine to meal times: How to beat jet lag",
