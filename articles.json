@@ -40,6 +40,40 @@
       "korean_summary": "역사학자 피터 살린스는 네안데르탈인이 화석이 발견되기 전부터 중세의 '야만인(Wild Man)' 이야기 속에 이미 있었다고 말한다. 1856년 첫 화석 이후 150년 동안, 네안데르탈인은 제국주의·인종주의 시대엔 '열등한 짐승'으로, 이후엔 '우리보다 착한 존재'로, 다시 '정복당한 열등 종'으로 계속 이미지가 바뀌었다. 2010년 게놈 해독으로 비아프리카인에게 약 2%의 네안데르탈 DNA가 있다는 게 밝혀졌지만 편견은 사라지지 않았다. 결론: 네안데르탈인에 대한 이야기는 사실 그들이 아니라 '우리가 그들이 어떤 존재이길 원했는지'를 보여 주는 거울이다."
     },
     {
+      "id": "reddit-eli5-why-movie-giants-move-slowly",
+      "date": "2026-12-30",
+      "title": "Reddit r/explainlikeimfive: ELI5: Why does every movie that has a giant person or being in it, the giant moves slowly almost in slow motion? Would a giant person actually look like theyre moving slowly or is that just for dramatic effect?",
+      "url": "https://www.reddit.com/r/explainlikeimfive/comments/1yvxsvt/eli5_why_does_every_movie_that_has_a_giant_person/",
+      "topics": [
+        "레딧",
+        "과학"
+      ],
+      "difficulty": "쉬움",
+      "easy_summary": [
+        "To a tiny bug, you probably look like you are moving in slow motion — and a giant would look slow to you in much the same way.",
+        "In r/explainlikeimfive, someone asked a question they had wondered about since childhood. Why do giants in movies move so slowly? Is there a real scientific reason, or do filmmakers only do it to make giants seem more dramatic?",
+        "The most popular comments said it is mostly a matter of scale (크기와 비율). A giant's body moves across a much greater distance, so one step takes longer. Think of an elephant and a small dog walking: the small dog moves its legs much faster. In the same way, insects can move their legs or fly away so quickly that people barely notice.",
+        "Another commenter compared giants to wind turbines (풍력 발전기). From far away, the blades (날개) seem to turn slowly, but their ends can actually be moving very fast. Big things often look slow when we see them from a distance.",
+        "Size also matters for strength. Bigger animals and creatures tend to be weaker compared with their own weight, because as something grows, its weight increases faster than its muscle strength. Another commenter said this is also why a huge monster like Godzilla would seem to move slowly.",
+        "Filmmakers use the same idea. When they destroy a small model for a movie, they sometimes film with extra frames per second (1초에 찍는 사진의 수). When the film plays at normal speed, the fall takes longer and looks like a real building falling down."
+      ],
+      "expressions": [
+        {
+          "en": "a matter of scale",
+          "ko": "크기·규모의 문제"
+        },
+        {
+          "en": "in slow motion",
+          "ko": "느린 동작으로, 슬로모션으로"
+        },
+        {
+          "en": "from a distance",
+          "ko": "멀리서"
+        }
+      ],
+      "korean_summary": "영화 속 거인은 왜 느릿느릿 움직일까요? 레딧 사용자들은 크기의 차이가 주요 이유라고 답했어요. 거인은 한 번 움직일 때 더 먼 거리를 이동하고, 큰 물체는 멀리서 보면 실제로 빨라도 느려 보일 수 있어요. 또 몸이 커질수록 무게가 근력보다 빠르게 늘어나기 때문에 움직임이 느려지는 경향도 있어요. 영화 제작자들은 이런 원리를 이용해 작은 모형을 더 많은 장면으로 촬영한 뒤, 일반 속도로 재생해서 실제 건물처럼 보이게 하기도 해요."
+    },
+    {
       "id": "bbc-how-to-beat-jet-lag",
       "date": "2026-12-28",
       "title": "Sunshine to meal times: How to beat jet lag",
