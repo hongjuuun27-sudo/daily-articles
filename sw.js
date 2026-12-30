@@ -7,7 +7,7 @@
    an entry to that file. A reader who is online should see the new article
    without waiting for this worker to change. Previously fetched articles
    stay readable offline from the cache. */
-var CACHE = "daily-articles-v3";
+var CACHE = "daily-articles-v4";
 
 var SHELL = [
   "./",
