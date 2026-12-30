@@ -107,6 +107,41 @@ a { color: var(--accent); }
 .tab-list.is-swiping .tab-indicator {
   transition: none;
 }
+
+.view-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 8px 14px 10px;
+}
+.view-btn {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  min-height: 40px;
+  padding: 8px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.view-btn.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.view-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.view-count {
+  font-weight: 600;
+  opacity: 0.85;
+}
 .pager-pane[aria-hidden="true"] {
   height: 0;
   overflow: hidden;
@@ -325,7 +360,7 @@ details.ko-summary .ko-body {
 }
 
 /* Past list */
-.list-section { margin-top: 32px; }
+.list-section { margin-top: 4px; }
 .list-head {
   display: flex;
   align-items: baseline;
@@ -468,6 +503,7 @@ details.ko-summary .ko-body {
   .container { padding: 22px 0 56px; }
   .pager-pane { padding: 0 22px; }
   .tab-bar { padding: 0 22px; }
+  .view-bar { padding: 8px 22px 12px; }
   .article-card { padding: 28px 30px 30px; }
   .title { font-size: 30px; }
   .summary { font-size: 19px; }
