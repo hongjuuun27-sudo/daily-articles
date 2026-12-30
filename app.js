@@ -3,6 +3,7 @@
 
   var WEEKDAYS = ["일", "월", "화", "수", "목", "금", "토"];
   var TAB_KEY = "daily-articles-tab";
+  var LEVEL_KEY = "daily-articles-level";
   var TABS = ["article", "reddit"];
   var SWIPE_LOCK = 10;
   var SWIPE_COMMIT_RATIO = 0.22;
@@ -17,6 +18,7 @@
     current: { article: null, reddit: null },
     view: { article: "today", reddit: "today" },
     filter: { article: "", reddit: "" },
+    level: "b1",
     swipe: null,
     ignoreClick: false
   };
@@ -163,11 +165,78 @@
     return null;
   }
 
-  function renderFeatured(a, tab, isLatest) {
-    var copy = labels(tab);
-    var summary = (a.easy_summary || []).map(function (p) {
+  function hasB2(a) {
+    return !!(a && a.b2_summary && a.b2_summary.length);
+  }
+
+  function readStoredLevel() {
+    try {
+      var v = localStorage.getItem(LEVEL_KEY);
+      return v === "b1" || v === "b2" || v === "original" ? v : "b1";
+    } catch (e) {
+      return "b1";
+    }
+  }
+
+  function storeLevel(level) {
+    try { localStorage.setItem(LEVEL_KEY, level); } catch (e) {}
+  }
+
+  function resolvedLevel(a) {
+    if (state.level === "original") return "original";
+    if (state.level === "b2" && hasB2(a)) return "b2";
+    return "b1";
+  }
+
+  function paragraphs(list) {
+    return (list || []).map(function (p) {
       return "<p>" + esc(p) + "</p>";
     }).join("");
+  }
+
+  function renderLevelSwitch(a) {
+    var level = resolvedLevel(a);
+    var b2Btn = hasB2(a)
+      ? '<button type="button" class="level-btn' + (level === "b2" ? " is-active" : "") + '" data-level="b2" aria-pressed="' + (level === "b2" ? "true" : "false") + '">보통 (B2)</button>'
+      : "";
+    return (
+      '<div class="level-switch" role="group" aria-label="요약 수준">' +
+        '<button type="button" class="level-btn' + (level === "b1" ? " is-active" : "") + '" data-level="b1" aria-pressed="' + (level === "b1" ? "true" : "false") + '">쉬움 (B1)</button>' +
+        b2Btn +
+        '<button type="button" class="level-btn' + (level === "original" ? " is-active" : "") + '" data-level="original" aria-pressed="' + (level === "original" ? "true" : "false") + '">원문</button>' +
+      "</div>"
+    );
+  }
+
+  function renderSummaryBlock(a, tab) {
+    var copy = labels(tab);
+    var level = resolvedLevel(a);
+    var title = level === "b2"
+      ? '보통 영어 요약 <span class="en" lang="en">B2 summary</span>'
+      : '쉬운 영어 요약 <span class="en" lang="en">B1 summary</span>';
+    var body;
+    if (level === "original") {
+      var sourceLabel = tab === "reddit" ? "레딧에서 원문 열기 ↗" : "원문 열기 ↗";
+      body =
+        '<div class="original-panel">' +
+          '<p class="original-note">원문 전체는 저작권 때문에 이 사이트에 싣지 않아요. 아래 버튼으로 원문을 열어 읽어 보세요.</p>' +
+          '<a class="original-link original-link-lg" href="' + esc(a.url) + '" target="_blank" rel="noopener noreferrer">' + sourceLabel + "</a>" +
+        "</div>";
+      title = '원문 <span class="en" lang="en">Original</span>';
+    } else {
+      body = '<div class="summary" lang="en">' + paragraphs(level === "b2" ? a.b2_summary : a.easy_summary) + "</div>";
+    }
+    return (
+      '<section class="section">' +
+        renderLevelSwitch(a) +
+        '<h2 class="section-title">' + title + "</h2>" +
+        body +
+      "</section>"
+    );
+  }
+
+  function renderFeatured(a, tab, isLatest) {
+    var copy = labels(tab);
 
     var expressions = (a.expressions || []).map(function (e) {
       return '<li><span class="en">' + esc(e.en) + '</span><span class="ko">' + esc(e.ko) + "</span></li>";
@@ -190,10 +259,7 @@
         "</div>" +
         '<a class="original-link" href="' + esc(a.url) + '" target="_blank" rel="noopener noreferrer">' + copy.source + "</a>" +
 
-        '<section class="section">' +
-          '<h2 class="section-title">쉬운 영어 요약 <span class="en" lang="en">Easy English summary</span></h2>' +
-          '<div class="summary" lang="en">' + summary + "</div>" +
-        "</section>" +
+        renderSummaryBlock(a, tab) +
 
         (expressions
           ? '<section class="section">' +
@@ -664,6 +730,7 @@
     }
     state.tab = resolveInitialTab();
     if (params.get("view") === "past") state.view[state.tab] = "past";
+    state.level = readStoredLevel();
   }
 
   function goToView(view, opts) {
@@ -730,6 +797,17 @@
     if (back) {
       e.preventDefault();
       goToView("past");
+      return;
+    }
+    var levelBtn = e.target.closest("[data-level]");
+    if (levelBtn) {
+      var next = levelBtn.getAttribute("data-level");
+      if (next === "b1" || next === "b2" || next === "original") {
+        state.level = next;
+        storeLevel(next);
+        rerenderPane("article");
+        rerenderPane("reddit");
+      }
     }
   });
   document.addEventListener("click", onDocClick, true);
