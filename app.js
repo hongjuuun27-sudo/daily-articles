@@ -15,6 +15,7 @@
     reddit: [],
     tab: "article",
     current: { article: null, reddit: null },
+    view: { article: "today", reddit: "today" },
     filter: { article: "", reddit: "" },
     swipe: null,
     ignoreClick: false
@@ -114,11 +115,15 @@
     var q = [];
     if (id) q.push("id=" + encodeURIComponent(id));
     if (tab === "reddit") q.push("tab=reddit");
-    return "./" + (q.length ? "?" + q.join("&") : "");
+    q.push("view=past");
+    return "./?" + q.join("&");
   }
 
-  function tabUrl(tab) {
-    return tab === "reddit" ? "./?tab=reddit" : "./";
+  function tabUrl(tab, view) {
+    var q = [];
+    if (tab === "reddit") q.push("tab=reddit");
+    if (view === "past") q.push("view=past");
+    return "./" + (q.length ? "?" + q.join("&") : "");
   }
 
   function labels(tab) {
@@ -127,7 +132,7 @@
         today: "오늘의 레딧",
         past: "지난 레딧",
         other: "다른 레딧",
-        latestLink: "← 최신 레딧으로",
+        latestLink: "← 지난 글",
         source: "레딧에서 보기 ↗",
         emptyPast: "아직 지난 레딧 글이 없어요.",
         emptyAll: "아직 올라온 레딧 글이 없어요.",
@@ -138,7 +143,7 @@
       today: "오늘의 아티클",
       past: "지난 아티클",
       other: "다른 아티클",
-      latestLink: "← 최신 아티클로",
+      latestLink: "← 지난 글",
       source: "원문 보기 ↗",
       emptyPast: "아직 지난 아티클이 없어요.",
       emptyAll: "아직 올라온 아티클이 없어요.",
@@ -168,7 +173,7 @@
       return '<li><span class="en">' + esc(e.en) + '</span><span class="ko">' + esc(e.ko) + "</span></li>";
     }).join("");
 
-    var back = isLatest ? "" : '<a class="back-link" href="' + tabUrl(tab) + '">' + copy.latestLink + "</a>";
+    var back = isLatest ? "" : '<a class="back-link" href="' + tabUrl(tab, "past") + '">' + copy.latestLink + "</a>";
 
     return (
       back +
@@ -235,11 +240,10 @@
     return '<div class="filter-row" data-hscroll="1">' + chipsHtml + "</div>";
   }
 
-  function renderList(tab, currentId, latestId) {
+  function renderList(tab, latestId) {
     var copy = labels(tab);
     var all = listFor(tab);
-    var past = all.filter(function (a) { return a.id !== currentId; });
-    var isLatestView = currentId === latestId;
+    var past = all.filter(function (a) { return a.id !== latestId; });
     var filter = state.filter[tab] || "";
     var visible = filter
       ? past.filter(function (a) { return displayTopics(a).indexOf(filter) !== -1; })
@@ -305,7 +309,7 @@
     return (
       '<section class="list-section" id="past-' + tab + '">' +
         '<div class="list-head">' +
-          "<h2>" + (isLatestView ? copy.past : copy.other) + "</h2>" +
+          "<h2>" + copy.past + "</h2>" +
           '<span class="count">' + visible.length + copy.countUnit +
             (filter && past.length !== visible.length ? " / " + past.length + copy.countUnit : "") +
           "</span>" +
@@ -326,7 +330,9 @@
     var current = findById(state.current[tab]) || latest;
     if (itemType(current) !== tab) current = latest;
     var isLatest = current.id === latest.id;
-    return renderFeatured(current, tab, isLatest) + renderList(tab, current.id, latest.id);
+    if (!isLatest) return renderFeatured(current, tab, false);
+    if (state.view[tab] === "past") return renderList(tab, latest.id);
+    return renderFeatured(latest, tab, true);
   }
 
   function getRequestedId() {
@@ -369,15 +375,41 @@
     return findById(state.current[tab]) || all[0];
   }
 
+  function viewingPastItem(tab) {
+    var item = currentItem(tab);
+    var latest = listFor(tab)[0];
+    return !!(item && latest && item.id !== latest.id);
+  }
+
   function writeUrl(replace) {
     var tab = state.tab;
     var item = currentItem(tab);
     var latest = listFor(tab)[0];
     var id = item && latest && item.id !== latest.id ? item.id : null;
-    var next = id ? itemUrl(id, tab) : tabUrl(tab);
+    var view = id || state.view[tab] === "past" ? "past" : "today";
+    var next = id ? itemUrl(id, tab) : tabUrl(tab, view);
     var url = new URL(next, location.href);
     var method = replace ? "replaceState" : "pushState";
-    history[method]({ tab: tab, id: id }, "", url.pathname + url.search);
+    history[method]({ tab: tab, id: id, view: view }, "", url.pathname + url.search);
+  }
+
+  function updateViewBar() {
+    var tab = state.tab;
+    var all = listFor(tab);
+    var pastCount = Math.max(0, all.length - (all.length ? 1 : 0));
+    var onPast = state.view[tab] === "past" || viewingPastItem(tab);
+    var todayBtn = document.querySelector('.view-btn[data-view="today"]');
+    var pastBtn = document.querySelector('.view-btn[data-view="past"]');
+    var count = document.getElementById("past-count");
+    if (todayBtn) {
+      todayBtn.classList.toggle("is-active", !onPast);
+      todayBtn.setAttribute("aria-selected", onPast ? "false" : "true");
+    }
+    if (pastBtn) {
+      pastBtn.classList.toggle("is-active", onPast);
+      pastBtn.setAttribute("aria-selected", onPast ? "true" : "false");
+    }
+    if (count) count.textContent = pastCount + "편";
   }
 
   function updateChromeHeight() {
@@ -409,6 +441,7 @@
     if (typeof progress !== "number") progress = tab === "reddit" ? 1 : 0;
     setIndicator(progress);
     storeTab(tab);
+    updateViewBar();
   }
 
   function setTrack(offsetPx, animate) {
@@ -439,8 +472,12 @@
   }
 
   function updateTitle() {
-    var item = currentItem(state.tab);
     var siteTitle = state.site.title || "오늘의 영어 아티클";
+    if (state.view[state.tab] === "past" && !viewingPastItem(state.tab)) {
+      document.title = (state.tab === "reddit" ? "지난 레딧" : "지난 아티클") + " · " + siteTitle;
+      return;
+    }
+    var item = currentItem(state.tab);
     document.title = item ? item.title + " · " + siteTitle : siteTitle;
   }
 
@@ -461,6 +498,7 @@
     setTrack(tabOffset(state.tab), false);
     updateTitle();
     updateChromeHeight();
+    updateViewBar();
     bindPager();
   }
 
@@ -585,7 +623,12 @@
   function onTabClick(e) {
     var btn = e.target.closest("[data-tab]");
     if (!btn || !btn.classList.contains("tab")) return;
-    goToTab(btn.getAttribute("data-tab"), { animate: true });
+    var next = btn.getAttribute("data-tab");
+    if (next !== state.tab && viewingPastItem(state.tab)) {
+      var latest = listFor(state.tab)[0];
+      if (latest) state.current[state.tab] = latest.id;
+    }
+    goToTab(next, { animate: true });
   }
 
   function onFilterClick(e) {
@@ -604,14 +647,50 @@
   }
 
   function applyLocation() {
+    var params = new URLSearchParams(location.search);
     var reqId = getRequestedId();
     state.current.article = state.articles[0] ? state.articles[0].id : null;
     state.current.reddit = state.reddit[0] ? state.reddit[0].id : null;
+    state.view.article = "today";
+    state.view.reddit = "today";
     if (reqId) {
       var found = findById(reqId);
-      if (found) state.current[itemType(found)] = found.id;
+      if (found) {
+        var foundTab = itemType(found);
+        state.current[foundTab] = found.id;
+        var latest = listFor(foundTab)[0];
+        if (!latest || found.id !== latest.id) state.view[foundTab] = "past";
+      }
     }
     state.tab = resolveInitialTab();
+    if (params.get("view") === "past") state.view[state.tab] = "past";
+  }
+
+  function goToView(view, opts) {
+    opts = opts || {};
+    var tab = state.tab;
+    var latest = listFor(tab)[0];
+    var nextView = view === "past" ? "past" : "today";
+    var already = state.view[tab] === nextView && !viewingPastItem(tab);
+    state.view[tab] = nextView;
+    if (latest) state.current[tab] = latest.id;
+    renderAll();
+    if (!already && opts.updateUrl !== false) writeUrl(!!opts.replaceUrl);
+    window.scrollTo(0, 0);
+  }
+
+  function openItem(id, opts) {
+    opts = opts || {};
+    var found = findById(id);
+    if (!found) return;
+    var tab = itemType(found);
+    var latest = listFor(tab)[0];
+    state.tab = tab;
+    state.current[tab] = found.id;
+    state.view[tab] = latest && found.id !== latest.id ? "past" : "today";
+    renderAll();
+    if (opts.updateUrl !== false) writeUrl(!!opts.replaceUrl);
+    window.scrollTo(0, 0);
   }
 
   function render(data) {
@@ -632,7 +711,27 @@
   }
 
   document.querySelector(".tab-list").addEventListener("click", onTabClick);
-  document.getElementById("main").addEventListener("click", onFilterClick);
+  document.querySelector(".view-bar").addEventListener("click", function (e) {
+    var btn = e.target.closest("[data-view]");
+    if (!btn) return;
+    goToView(btn.getAttribute("data-view"));
+  });
+  document.getElementById("main").addEventListener("click", function (e) {
+    onFilterClick(e);
+    var past = e.target.closest(".past-item");
+    if (past) {
+      e.preventDefault();
+      var href = past.getAttribute("href") || "";
+      var id = new URL(href, location.href).searchParams.get("id");
+      if (id) openItem(id);
+      return;
+    }
+    var back = e.target.closest(".back-link");
+    if (back) {
+      e.preventDefault();
+      goToView("past");
+    }
+  });
   document.addEventListener("click", onDocClick, true);
   document.querySelector(".tab-list").addEventListener("keydown", function (e) {
     if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;

@@ -31,6 +31,11 @@
         <span class="tab-indicator" aria-hidden="true"></span>
       </div>
     </nav>
+
+    <div class="view-bar" role="tablist" aria-label="오늘 또는 지난 글">
+      <button type="button" class="view-btn is-active" data-view="today" aria-selected="true">오늘</button>
+      <button type="button" class="view-btn" data-view="past" aria-selected="false">지난 글 <span class="view-count" id="past-count"></span></button>
+    </div>
   </div>
 
   <main id="main" class="container">
