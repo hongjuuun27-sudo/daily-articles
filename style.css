@@ -127,7 +127,8 @@ a { color: var(--accent); }
 }
 
 .pager {
-  overflow: hidden;
+  overflow-x: clip;
+  overflow-y: visible;
   touch-action: pan-y;
 }
 .pager-track {
@@ -367,24 +368,16 @@ details.ko-summary .ko-body {
 
 .month-group { margin-bottom: 8px; }
 .month-head {
-  position: sticky;
-  top: var(--chrome-h);
-  z-index: 4;
   margin: 0;
   padding: 10px 6px 8px;
-  background: var(--bg);
   font-size: 15px;
   font-weight: 800;
   color: var(--ink);
 }
 .date-group { margin-bottom: 16px; }
 .date-group h3 {
-  position: sticky;
-  top: calc(var(--chrome-h) + 36px);
-  z-index: 3;
   margin: 0;
   padding: 6px 6px 8px;
-  background: var(--bg);
   font-size: 13.5px;
   font-weight: 700;
   color: var(--muted);
