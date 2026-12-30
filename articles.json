@@ -41,8 +41,10 @@
     },
     {
       "id": "reddit-eli5-why-movie-giants-move-slowly",
+      "type": "reddit",
+      "subreddit": "explainlikeimfive",
       "date": "2026-12-30",
-      "title": "Reddit r/explainlikeimfive: ELI5: Why does every movie that has a giant person or being in it, the giant moves slowly almost in slow motion? Would a giant person actually look like theyre moving slowly or is that just for dramatic effect?",
+      "title": "Why do giants in movies move so slowly?",
       "url": "https://www.reddit.com/r/explainlikeimfive/comments/1yvxsvt/eli5_why_does_every_movie_that_has_a_giant_person/",
       "topics": [
         "레딧",
