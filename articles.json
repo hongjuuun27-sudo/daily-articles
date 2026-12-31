@@ -5,6 +5,92 @@
   },
   "articles": [
     {
+      "id": "nautilus-new-years-resolutions-science",
+      "type": "article",
+      "date": "2027-01-01",
+      "title": "More People Keep Their New Year’s Resolutions Than You Might Think",
+      "url": "https://nautil.us/more-people-keep-their-new-years-resolutions-than-you-might-think-1287962/",
+      "topics": [
+        "심리",
+        "자기계발·동기부여"
+      ],
+      "difficulty": "보통",
+      "easy_summary": [
+        "Here is a surprising fact for New Year’s Day: in a study of Swedish adults, about 6 in 10 people were still keeping their New Year’s resolution (a promise to yourself for the new year) at the end of the year. But the popular advice for keeping goals did not seem to help.",
+        "The story starts with a 2017 study. Psychologists followed more than 1,000 adults for a whole year. People with “do something” goals, like “exercise more,” did better than people with “stop doing something” goals, like “stop eating sugary snacks.” One researcher, Per Carlbring, said: instead of “I will stop eating sweets,” try “I will eat fruit several times a day.” You replace the bad habit with a good one.",
+        "But that was not the main question of the 2017 study. The researchers really wanted to know if outside support helps. Some people got only three check-ins, and others got monthly check-ins and coaching. The amount of support did not matter much.",
+        "Now the same team has a new study in the journal PLOS One. They followed 629 Swedish adults with goals for 2024 and 2025. There were four groups: one got no advice, one was told to get support from another person, one was told to break the goal into small steps with deadlines, and one was told to use “SMART” goals (Specific, Measurable, Attractive, Realistic, Time-bound). The result: no clear difference between the groups. The advice groups did no better than the no-advice group.",
+        "The good news is about everyone together. At the end of January, 81% were still keeping their goals, fully or partly. By April, it was about two-thirds. At the end of the year, it was still around 60%. People reported this themselves, so it may not be perfect, but it is not bad.",
+        "Carlbring’s final advice: don’t give up when things get harder around April. Think of your goal as a lighthouse. Sometimes you move left and right, or even go the wrong way for a while. What matters is the direction you are going in the long term."
+      ],
+      "b2_summary": [
+        "If you assume most New Year’s resolutions collapse by February, a Swedish research team has some encouraging news: in their latest study, around 60 percent of people were still sticking to their goals, at least partly, by the end of the year. The catch? The classic goal-setting tips made no measurable difference.",
+        "The writer, Jake Currie, starts with a 2017 study in which psychologists tracked more than 1,000 adults throughout an entire year. Those whose resolutions were about doing something, such as exercising more, were more successful than those trying to avoid something, such as cutting out sugary snacks. Study author Per Carlbring suggested reframing your goals accordingly: rather than vowing to stop eating sweets, promise yourself you will eat fruit several times a day, so a healthier habit takes the old one’s place.",
+        "Currie points out, however, that wording wasn’t really what that study was about. Its real aim was to find out whether outside support helped people keep their resolutions. Participants were split into three groups, ranging from just three check-ins to monthly check-ins plus coaching, and, interestingly, the level of support barely seemed to matter.",
+        "The team’s new study, published in PLOS One, asked whether one-off advice at the start of the year makes a difference. Following 629 Swedish adults who set goals for 2024 and 2025, the researchers divided them into four groups: no advice at all; involve another person for social support; break the goal into smaller steps with deadlines; or use the SMART method (Specific, Measurable, Attractive, Realistic and Time-bound). Once again, there were no statistically significant differences. As Carlbring put it, the people given traditional advice “did no better than the group who received no advice at all.”",
+        "Still, the overall numbers offer a glimmer of hope. By the end of January, 81 percent of participants were still on track, fully or partially. That figure slipped to roughly two-thirds by April but was still hovering around 60 percent at year’s end. The data were self-reported, so they should be taken with a grain of salt, but six in ten people hanging in there for a whole year is hardly a disaster.",
+        "Carlbring’s takeaway is that a rough patch around April is no reason to throw in the towel. He compares a goal to a lighthouse you steer towards: you may have to tack back and forth, and you may even drift off course for a while, but what really counts is where you’re heading in the long run. Currie adds that this is sound advice not only for people making resolutions but also for the scientists studying them."
+      ],
+      "expressions": [
+        {
+          "en": "stick to (a goal)",
+          "ko": "(목표를) 꾸준히 지키다"
+        },
+        {
+          "en": "a glimmer of hope",
+          "ko": "한 줄기 희망"
+        },
+        {
+          "en": "throw in the towel",
+          "ko": "포기하다, 손을 들다"
+        }
+      ],
+      "korean_summary": "스웨덴 연구팀이 새해 결심을 한 629명을 1년간 추적했더니, 친구의 도움 받기·작은 단계로 나누기·SMART 목표 같은 흔한 조언은 아무 조언도 받지 않은 그룹과 차이가 없었어요. 그래도 연말까지 약 60%가 결심을 (일부라도) 지켰어요. 연구자는 4월쯤 힘들어져도 포기하지 말고, 목표를 길게 보고 나아갈 '등대'처럼 생각하라고 해요. '하지 않기'보다 '하기' 목표가 더 잘 지켜진다는 2017년 연구도 소개해요."
+    },
+    {
+      "id": "reddit-til-shipgoo001-unknown-microbes",
+      "type": "reddit",
+      "subreddit": "todayilearned",
+      "date": "2027-01-01",
+      "title": "Black goo on a ship turned out to be unknown life",
+      "url": "https://www.reddit.com/r/todayilearned/comments/1yx9vl2/",
+      "topics": [
+        "레딧",
+        "과학",
+        "자연·환경"
+      ],
+      "difficulty": "쉬움",
+      "easy_summary": [
+        "A ship captain found black, slimy goo coming out near his ship’s rudder (the part that steers the ship). He tried to burn it with a blowtorch, and it would not burn. Later, DNA tests showed it contained living things that scientists had never seen before.",
+        "This popular post (about 17,000 upvotes) shared the story from Wikipedia. In summer 2024, the research ship Blue Heron was studying algae in Lake Erie, one of the Great Lakes between the US and Canada. The ship went to a shipyard in Cleveland for repairs. There, the captain saw the goo and worried it was pollution from the ship. But it left no oily shine on water, and it did not catch fire.",
+        "The team gave it a temporary name: “ShipGoo001.” Scientists at the University of Minnesota Duluth studied the DNA. They found about 20 DNA sequences. Most were from known microbes (very small living things) that live in places like tar pits and oil wells. But two did not match any known life: one archaeon (a very old type of single-cell life) and one bacterium. They may belong to completely new groups of life. The discovery was announced in 2025.",
+        "The rudder area has almost no oxygen, so these microbes probably live without oxygen. They may help cause rust on the ship, and they may make methane gas. Studying them could help stop corrosion (metal damage) or even help make biofuel.",
+        "The comments were very funny. The top comment loved the name “ShipGoo001”: the scientists left room for 998 more kinds of ship goo! Another comment explained that the goo came out of the ship in dry dock, not out of the ground. Others joked that it sounds like an X-Files episode, that trying to burn an unknown life form is how horror movies start, and that the next one should be “ShipGoo002.”"
+      ],
+      "b2_summary": [
+        "Imagine finding a black, tar-like slime oozing from your ship, taking a blowtorch to it, and watching it refuse to burn. That is roughly what happened to the captain of a Great Lakes research vessel, and DNA tests later suggested the goo contained two forms of microbial life that science had never described before.",
+        "The post, which racked up around 17,000 upvotes, links to the Wikipedia article on “ShipGoo001.” In the summer of 2024, the research vessel Blue Heron had been studying algal blooms in Lake Erie when it went into a Cleveland shipyard to have damaged propeller shaft bearings looked at. While the ship was out of the water, the captain noticed a black, slimy substance oozing from near the rudder. Fearing it might be a pollutant leaking from the ship, he tested it: unlike oil, it left no sheen on water, and it wouldn’t ignite even under a blowtorch. Since the rudder is lubricated only by lake water, a chemical leak seemed unlikely anyway.",
+        "Staff at the Large Lakes Observatory, which runs the ship, gave the substance the tongue-in-cheek placeholder name “ShipGoo001” and passed samples to scientists at the University of Minnesota Duluth. Sequencing turned up about twenty DNA sequences. Most matched microbes typically found in tar pits and oil wells, but two matched nothing in existing databases: an archaeon that seems to belong to a brand-new order and a bacterium that may represent an entirely new phylum, a very high-level branch on the tree of life. The find was announced in 2025.",
+        "Because the rudder housing contains hardly any oxygen, the organisms are thought to be anaerobic. They may form part of a tiny food web living inside the housing, they might have contributed to corrosion of the rudder shaft, and they show signs of producing methane. That means studying them could eventually help engineers fight corrosion or even feed into biofuel research. Oddly, there was no sign of the goo during the ship’s previous maintenance in 2021.",
+        "As usual, the comments were half science, half comedy. The most-upvoted reply praised the researchers’ optimism in leaving room for 998 more discoveries before the numbering system runs out. Another clarified that the goo was oozing out of the ship in dry dock, not out of the ground, and stressed how unusual a new high-level group of microbes would be. Others said the story was “very X-Files coded,” joked that attacking an unknown species with fire is exactly how a horror film begins, and suggested a sequel title: “ShipGoo002: Electric Googaloo.”"
+      ],
+      "expressions": [
+        {
+          "en": "ooze (from)",
+          "ko": "(끈적한 것이) 스며 나오다"
+        },
+        {
+          "en": "placeholder name",
+          "ko": "임시 이름"
+        },
+        {
+          "en": "rack up",
+          "ko": "(점수·숫자를) 쌓다, 기록하다"
+        }
+      ],
+      "korean_summary": "2024년 오대호 연구선 블루 헤론호를 수리하던 중 방향타 근처에서 검고 끈적한 물질이 흘러나왔는데, 토치로 불을 붙여도 타지 않았어요. 'ShipGoo001'이라는 임시 이름이 붙은 이 물질의 DNA를 분석하니, 지금까지 알려지지 않은 고세균과 세균이 한 종씩 나왔어요. 산소 없이 사는 미생물로 보이며 부식이나 메탄 생성과 관련 있을 수 있어요. 댓글에선 '998개 더 발견할 자리를 남겨 둔 이름'이라며 재미있어했어요."
+    },
+    {
       "id": "conversation-ai-2027-predictions",
       "type": "article",
       "date": "2026-12-31",
