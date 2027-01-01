@@ -5,6 +5,93 @@
   },
   "articles": [
     {
+      "id": "knowable-slow-earthquakes-big-ones",
+      "type": "article",
+      "date": "2027-01-02",
+      "title": "Slow earthquakes are reshaping how we pinpoint where ‘the big ones’ will happen",
+      "url": "https://knowablemagazine.org/content/article/physical-world/2026/understanding-slow-earthquakes",
+      "topics": [
+        "과학",
+        "자연·환경"
+      ],
+      "difficulty": "도전",
+      "easy_summary": [
+        "Some earthquakes are so slow that nobody feels them. They can last for days or months. But they can still release as much energy as a big earthquake of magnitude 7 or more. And sometimes they help start a real, dangerous earthquake.",
+        "These “slow earthquakes” (also called silent earthquakes) happen where one tectonic plate (a huge piece of the Earth’s surface) slides under another. People only discovered them in 1997, in Japan and in Cascadia, because they needed very exact GPS tools. Now scientists know they are a normal part of how faults (cracks in the Earth’s crust) work.",
+        "Why do they matter? When part of a fault slides slowly, it pushes stress onto the parts that are stuck. If a stuck part gets too much stress, it can break suddenly. That is a big earthquake.",
+        "Costa Rica is a great place to study this. Scientist Marino Protti and his team watched the Nicoya Peninsula for years with 33 very exact GPS stations. They saw slow earthquakes about every two years. In 2012, just three months before a magnitude 7.6 earthquake, they published a map of the stuck part of the fault. The earthquake hit exactly there. One week before it, the fault started moving much faster. Protti called the last slow earthquake “the straw that broke the camel’s back.”",
+        "Now the team is watching the Osa Peninsula. Big earthquakes hit there in 1904, 1941 and 1983, about every 40 years. The fault is stuck and is like a spring pulled back two meters. When it lets go, it could cause an earthquake of magnitude 7.2 to 7.4.",
+        "In Mexico, the most dangerous part, the Guerrero gap, is under deep ocean. It has been stuck since 1911 and could cause an earthquake bigger than magnitude 8. Scientists put special tools on the sea floor. They found that the ocean plate sometimes suddenly pulls down faster. These “pulls” came before earthquakes in 2020, 2021 and 2022.",
+        "In Chile, in 2014, a slow earthquake moved for eight months before a magnitude 8.2 earthquake and tsunami. But there is still a mystery: in Chile’s Atacama region, the ground moves, but the slow earthquakes make no small shaking signals at all.",
+        "The big lesson: scientists still cannot say when an earthquake will happen. But slow earthquakes help them see where stress is building up, and about how big the next quake could be. AI may help them study all this data. The goal is to read the danger map before the ground breaks."
+      ],
+      "b2_summary": [
+        "Imagine an earthquake that releases as much energy as a magnitude 7 quake, yet nobody on the surface notices a thing. These “slow” or “silent” earthquakes unfold over days or even months, and seismologists are discovering that they can quietly set the stage for the truly destructive ruptures that follow.",
+        "Slow earthquakes typically occur in subduction zones, where one tectonic plate dives beneath another. Rather than shaking the ground, they release stress gradually. The catch is that, as one section of the fault slips gently, it shifts that stress onto neighbouring patches that remain firmly locked — and occasionally tips them over the edge. Because they are invisible without high-precision GPS, they weren’t detected until 1997, in Japan and Cascadia. Today they are understood as a normal part of the tectonic cycle rather than a strange anomaly.",
+        "This has fuelled a shift in seismology: from prediction to anticipation. Predicting a quake means knowing where, when and how big it will be, and the “when” remains almost impossible. But pinpointing where stress is building, and roughly how much, is increasingly within reach.",
+        "Costa Rica offers a striking example. Using 33 millimetre-precise geodetic receivers, Marino Protti’s team recorded slow earthquakes on the Nicoya Peninsula roughly every two years, accompanied by faint “tremors” that act as their seismic signature. Three months before the magnitude 7.6 Nicoya earthquake of 2012, they published a map of the locked patch of the fault — and the quake struck exactly there. A week beforehand, the slip rate skyrocketed; Protti describes that final slow event as “the straw that broke the camel’s back.” Because Costa Rica’s locked patches are small, quakes there rarely exceed magnitude 8 but recur every 40 to 50 years, giving scientists frequent chances to test their models. Attention has now turned to the Osa Peninsula, hit in 1904, 1941 and 1983, which has built up a two-metre “slip debt” — like a giant spring pulled back — that could unleash a magnitude 7.2–7.4 earthquake.",
+        "In Mexico, the most worrying segment, the 200-kilometre Guerrero gap, lies deep under the sea and has been locked since 1911. It could produce a quake above magnitude 8, with shaking in Mexico City up to three times as violent as the 1985 disaster that killed 10,000 people. Using seafloor pressure sensors and tilt meters, a UNAM team documented “slab-pull surges” — sudden accelerations as the ocean plate sinks toward the mantle — which preceded major quakes in 2020, 2021 and 2022. In Chile, an eight-month slow earthquake quietly released most of its energy before the magnitude 8.2 Iquique quake and tsunami of 2014, a process known as progressive nucleation.",
+        "Plenty of puzzles remain. No one knows why some slow earthquakes trigger big ones while others don’t, and in Chile’s Atacama gap the ground shifts without producing any tremor at all. Researchers hope to use slow earthquakes as “stress gauges”: if their cycles shorten or change pattern, a neighbouring fault may be nearing rupture — a task that will demand AI to sift through vast data streams. As the article concludes, seismology has stopped chasing the date of the disaster and now focuses on what it can actually measure: exactly where the force behind the next big one is building up."
+      ],
+      "expressions": [
+        {
+          "en": "the straw that broke the camel’s back",
+          "ko": "마지막 결정타, 참다 참다 터지게 만든 마지막 한 가지"
+        },
+        {
+          "en": "set the stage for",
+          "ko": "~의 발판을 마련하다, ~이 일어날 여건을 만들다"
+        },
+        {
+          "en": "sooner or later",
+          "ko": "조만간, 언젠가는"
+        }
+      ],
+      "korean_summary": "사람이 전혀 느끼지 못한 채 며칠~몇 달에 걸쳐 일어나는 '느린 지진'이 큰 지진을 일으키는 방아쇠가 될 수 있다는 글이에요. 느린 지진은 단단히 붙어 있는 단층 부분으로 응력을 옮기는데, 코스타리카 연구팀은 이를 관측해 2012년 규모 7.6 니코야 지진이 날 곳을 정확히 짚었어요. 멕시코와 칠레 사례도 소개하며, 지진이 '언제' 날지는 여전히 모르지만 '어디서, 얼마나 크게' 날지는 점점 알 수 있게 됐다고 말해요."
+    },
+    {
+      "id": "reddit-ysk-healthy-teeth-not-pure-white",
+      "type": "reddit",
+      "subreddit": "YouShouldKnow",
+      "date": "2027-01-02",
+      "title": "Why healthy teeth aren’t pure white",
+      "url": "https://www.reddit.com/r/YouShouldKnow/comments/1yy60ol/",
+      "topics": [
+        "레딧",
+        "건강",
+        "과학"
+      ],
+      "difficulty": "쉬움",
+      "easy_summary": [
+        "Are your teeth not as white as the teeth in toothpaste ads? Good news: that is normal. Healthy natural teeth often have a little yellow color.",
+        "This popular post (about 3,800 upvotes) explains why. The outer layer of a tooth is called enamel. Enamel is a bit translucent (light can pass through it a little). Under the enamel is dentin, and dentin is naturally yellowish. So the yellow color of the dentin shows through the enamel.",
+        "The writer shared scientific reviews from the Journal of Dentistry to support this. Tooth color is also different for each person. Age, how thick your enamel is, and stains from outside can all change it.",
+        "The main point: white teeth do not always mean healthy teeth, and slightly yellow teeth do not always mean unhealthy teeth.",
+        "The comments were fun. The top comment said that when the writer traveled for work, Europeans said Americans were easy to spot because their teeth were unnaturally white. Another person laughed at a toothpaste ad that compares teeth to a white tissue. One person said their dentist told them not to bother with whitening and to stop watching toothpaste commercials. Others said very white teeth on actors look fake or even creepy."
+      ],
+      "b2_summary": [
+        "Ever wondered why your teeth never quite match the dazzling smiles in toothpaste commercials? According to this widely upvoted post, that’s because healthy natural teeth aren’t supposed to be pure white — a slight yellowish tint is completely normal.",
+        "The explanation lies beneath the surface. Enamel, the outer layer of a tooth, is slightly translucent rather than fully opaque. Underneath it sits dentin, which is naturally yellowish. Since light passes through the enamel, the colour of the dentin shows through and shapes the overall shade of your teeth. The poster backed this up with several reviews published in the Journal of Dentistry, and pointed out that tooth colour also varies from person to person depending on age, enamel thickness and external staining.",
+        "The takeaway is simple: white doesn’t automatically mean healthy, and slightly yellow doesn’t automatically mean unhealthy.",
+        "The comment section ran with the idea. The top comment came from someone who used to work in international tourism: Europeans apparently said Americans were easy to spot because their teeth were unnaturally white. Others rolled their eyes at a toothpaste ad comparing teeth to a bleached tissue, and one person said their dentist advised against whitening altogether and told them to stop watching toothpaste ads. Several people complained that actors’ blindingly white teeth look fake, even uncanny, while another argued that the industry deliberately pushed the “whiter is better” idea, leading to sensitive teeth and more dental bills later on."
+      ],
+      "expressions": [
+        {
+          "en": "show through",
+          "ko": "(안쪽의 것이) 비쳐 보이다"
+        },
+        {
+          "en": "roll one’s eyes at",
+          "ko": "~에 어이없어하다, 눈을 굴리다"
+        },
+        {
+          "en": "not bother (with)",
+          "ko": "(굳이) ~하지 않다, 애쓰지 않다"
+        }
+      ],
+      "korean_summary": "건강한 치아는 원래 새하얗지 않고 약간 누르스름한 게 정상이라는 글이에요. 치아 바깥의 법랑질이 반투명해서, 그 아래 누런 상아질의 색이 비쳐 보이기 때문이에요. 댓글에선 '유럽에선 너무 하얀 치아로 미국인을 알아본다', '치과 의사가 미백하지 말고 치약 광고 그만 보라고 했다' 같은 이야기가 인기를 끌었어요."
+    },
+    {
       "id": "nautilus-new-years-resolutions-science",
       "type": "article",
       "date": "2027-01-01",
